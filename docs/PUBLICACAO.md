@@ -57,7 +57,7 @@ Sem os itens de e-mail, os pedidos continuam gravados e visíveis em `/admin`, m
 ## 4. Conferir depois de publicar
 
 - Abra o site em uma janela anônima: o contador deve ir de 0 para 1 e continuar em 1 ao atualizar.
-- Envie um pedido em `/advertise-with-us` e veja se aparece em `/admin` e no e-mail.
+- Envie uma mensagem em `/contact` e veja se aparece em `/admin` e no e-mail. Em `/advertise-with-us`, confira o endereço de e-mail para anúncios.
 - Em `/admin`, importe um artigo do PubMed.
 - Abra as três ferramentas no celular.
 
