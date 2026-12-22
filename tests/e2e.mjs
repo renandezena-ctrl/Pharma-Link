@@ -60,7 +60,7 @@ try {
   s = await stats(); ok(s.radar === 1 && s.patents === 1 && s.api === 1 && s.total === 1, 'one access per module, still one visit', JSON.stringify(s));
   ok(!(await sql("select 1 from visit_marks where hash !~ '^[0-9a-f]{64}$'")).length, 'only anonymous marks are stored');
   // ----- forms -----
-  await p.goto(B + '/advertise-with-us'); await shot(p, 'form', true); ok(!(await p.locator('main form').count()) && await p.locator('main a[href="mailto:pharma.link.contact.site@gmail.com"]').count() === 1, 'advertising page shows the e-mail and no form');
+  await p.goto(B + '/advertise-with-us'); await shot(p, 'form', true); ok(await p.locator('main form').count() === 1 && await p.locator('main a[href="mailto:pharma.link.contact.site@gmail.com"]').count() === 1, 'advertising page shows the form and the e-mail');
   await fetch(B + '/api/advertise', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ company_name: 'Teste Ltda', country: 'Brazil', contact_person: 'Ana Teste', email: 'ana@example.com', website: 'https://example.com', products: 'HPLC columns', description: "Launch 'x' <b>", segment: 'analytical', interests: ['equipment_promotion'] }) });
   const [ar] = await sql('select * from ad_requests'); ok(ar?.company_name === 'Teste Ltda' && ar.interests[0] === 'equipment_promotion' && mails[0]?.to[0] === 'admin@example.com', 'advertising request stored and e-mailed', JSON.stringify([ar, mails]));
   await p.goto(B + '/pt/contact'); ok(!(await p.locator('main form').count()) && await p.locator('main a[href="mailto:pharma.link.contact.site@gmail.com"]').count() === 1, 'contact page shows the e-mail and no form');

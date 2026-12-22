@@ -10,7 +10,7 @@ Em **Settings > Pages**, escolha **Deploy from a branch**, ramo **gh-pages**, pa
 
 O GitHub Pages só entrega arquivos prontos. Funcionam as páginas, as três ferramentas, as buscas ao vivo e os downloads. **Não funcionam** o contador próprio do site e a administração, que precisam do servidor e do banco descritos em [PUBLICACAO.md](PUBLICACAO.md).
 
-As visitas são contadas pelo GoatCounter, em https://pharmalink.goatcounter.com. A conta fica em `scripts/goatcounter.mjs`. Para os totais aparecerem no site, ligue **Allow adding visitor counts on your website** nas configurações do GoatCounter.
+As visitas são contadas pelo GoatCounter, em https://pharmalink.goatcounter.com. A conta fica em `scripts/services.mjs`, junto com a chave pública do Web3Forms, que encaminha por e-mail os pedidos do formulário de anúncio. Para os totais aparecerem no site, ligue **Allow adding visitor counts on your website** nas configurações do GoatCounter.
 
 Aqui o conteúdo vem dos arquivos do projeto: notícias em `content/articles.mjs` e itens do radar em `content/radar.json`. O conteúdo gravado em `/admin` não aparece nesta versão.
 

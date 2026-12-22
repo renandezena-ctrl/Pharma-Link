@@ -24,14 +24,37 @@
     addEventListener('load', () => { if (window.PL_GC) visits(); });
   }
   if (total && !document.getElementById('platforms')) document.querySelector('main .bg-mist')?.remove();
+  // Advertising requests go to Web3Forms, which forwards them by e-mail.
+  const advertise = (f) => {
+    const e = f.elements, b = f.querySelector('button'), alert = f.querySelector('[role=alert]'), label = b.textContent;
+    f.addEventListener('submit', async (x) => {
+      x.preventDefault(); alert.textContent = '';
+      if (e.fax.value || b.disabled) return; // fax is hidden and only robots fill it
+      const picks = [...f.querySelectorAll('[name=interests]:checked')].map((i) => i.closest('label').textContent.trim());
+      if (!picks.length) { alert.textContent = t('Choose at least one advertising interest.', 'Escolha pelo menos um interesse em publicidade.'); f.querySelector('[name=interests]').focus(); return; }
+      const v = (n) => e[n].value.trim();
+      b.disabled = true; b.textContent = t('SENDING…', 'ENVIANDO…');
+      try {
+        const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({
+          access_key: window.PL_FORM_KEY, subject: `PHARMA LINK | Pedido de anúncio: ${v('company_name')}`, email: v('email'), replyto: v('email'),
+          Empresa: v('company_name'), 'País': v('country'), Contato: v('contact_person'), Site: v('website') || '-', Segmento: e.segment.selectedOptions[0].text,
+          'Produtos ou serviços': v('products'), Interesses: picks.join(', '), 'Descrição': v('description') || '-', Idioma: pt ? 'Português' : 'English' }) });
+        const d = await r.json().catch(() => ({}));
+        if (r.ok && d.success) {
+          const ok = document.createElement('div'), h = document.createElement('h2'), p = document.createElement('p');
+          ok.className = 'rounded-2xl bg-ice p-8 text-lg'; ok.setAttribute('role', 'status'); ok.tabIndex = -1; h.className = 'text-2xl font-bold'; p.className = 'mt-2';
+          h.textContent = t('Request received', 'Pedido recebido'); p.textContent = t('We will reply to the e-mail you gave.', 'Responderemos no e-mail informado.');
+          ok.append(h, p); f.replaceWith(ok); ok.focus(); return;
+        }
+        alert.textContent = r.status === 429 ? t('Too many requests. Try again later.', 'Muitos envios. Tente de novo mais tarde.') : t('Your request was not sent. Try again later or use the e-mail below.', 'Seu pedido não foi enviado. Tente mais tarde ou use o e-mail abaixo.');
+      } catch { alert.textContent = t('No connection. Your text is still here, so try again.', 'Sem conexão. Seu texto continua aqui, tente de novo.'); }
+      b.disabled = false; b.textContent = label;
+    });
+  };
   for (const f of document.querySelectorAll('main form')) {
     const e = f.elements;
-    if (e.company_name || e.message) {
-      const b = f.querySelector('button'), p = document.createElement('p');
-      p.className = 'rounded-xl bg-ice p-5 text-lg font-semibold sm:col-span-2'; p.id = 'form-note';
-      p.textContent = t('This form is not receiving messages yet. It will open soon.', 'Este formulário ainda não está recebendo mensagens. Será aberto em breve.');
-      f.prepend(p); b.disabled = true; b.setAttribute('aria-describedby', p.id); f.addEventListener('submit', (x) => x.preventDefault());
-    } else if (e.topic) {
+    if (e.company_name) advertise(f);
+    else if (e.topic) {
       const g = f.nextElementSibling, cards = [...g.children], none = document.createElement('p');
       none.className = 'lead'; none.hidden = true; none.setAttribute('role', 'status'); none.textContent = t('Nothing published on this yet.', 'Ainda não há publicações sobre isto.'); g.after(none);
       const run = (x) => {
