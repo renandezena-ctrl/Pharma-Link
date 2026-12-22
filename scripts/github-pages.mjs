@@ -8,6 +8,7 @@ import { services } from './services.mjs';
 const root = new URL('..', import.meta.url).pathname, out = root + 'pages/', from = 'http://localhost:3105';
 const [owner, repo] = (process.env.GITHUB_REPOSITORY ?? 'renandezena-ctrl/Pharma-Link').split('/');
 const site = (process.env.PAGES_URL ?? `https://${owner.toLowerCase()}.github.io/${repo}`).replace(/\/$/, ''), base = new URL(site + '/').pathname;
+const ver = Date.now().toString(36); // new address for the scripts on every build, so that browsers do not keep an old copy
 fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out + 'static/media', { recursive: true });
 
 // Stands in for the database while the pages are being written, with the content of the repository.
@@ -32,7 +33,7 @@ try {
     // Canonical and language links are absolute; folders on GitHub Pages end with a slash.
     h = h.replaceAll(/(<link[^>]+rel="(?:canonical|alternate)"[^>]+href=")([^"]+)"/g, (m, a, x) => (x.startsWith(site) ? `${a}${slash(x)}"` : m));
     // The counter goes last, so that PL_GC exists only after it: static.js is added before it and waits for the page to load.
-    return services(h.replace('</body>', `<script>window.PL_BASE='${up}'</script><script src="${up}static.js"></script>${tool ? `<script src="${up}apps/platform.js"></script><script src="${up}apps/${tool}/app.js"></script>` : u.replace(/^\/pt/, '') === '/scientific-news' ? `<script src="${up}apps/pesquisa.js"></script>` : ''}</body>`).replace('<html ', `<html data-pt="${pt ? 1 : 0}" `), u);
+    return services(h.replace('</body>', `<script>window.PL_BASE='${up}'</script><script src="${up}static.js?v=${ver}"></script>${tool ? `<script src="${up}apps/platform.js?v=${ver}"></script><script src="${up}apps/${tool}/app.js?v=${ver}"></script>` : u.replace(/^\/pt/, '') === '/scientific-news' ? `<script src="${up}apps/pesquisa.js?v=${ver}"></script>` : ''}</body>`).replace('<html ', `<html data-pt="${pt ? 1 : 0}" `), u);
   };
   const write = (p, h) => { fs.mkdirSync(out + p, { recursive: true }); fs.writeFileSync(`${out}${p}index.html`, h); };
   for (const u of urls) { const p = slash(u).slice(1); write(p, page(await get(u), '../'.repeat(p.split('/').length - 1), u)); }
