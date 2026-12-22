@@ -1,4 +1,4 @@
-// Search in scientific databases, on the Scientific Search page. Everything runs in the visitor's browser.
+// Search in scientific databases, on the Literature Search page. Everything runs in the visitor's browser.
 (() => {
   const f = document.getElementById('sci-form'), out = document.getElementById('sci-out'); if (!f || f.dataset.on) return; f.dataset.on = '1';
   const pt = document.documentElement.lang.startsWith('pt'), t = (en, p) => (pt ? p : en), loc = pt ? 'pt-BR' : 'en-US', e = encodeURIComponent, own = document.currentScript?.src || '/apps/pesquisa.js';
