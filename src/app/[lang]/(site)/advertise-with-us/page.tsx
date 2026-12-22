@@ -1,7 +1,7 @@
 import { PageHead } from '@/components/ui';
+import { MAIL } from '@/lib/contact';
 import { L, type Lang } from '@/lib/i18n';
 import { meta } from '@/lib/seo';
-const MAIL = 'pharma.link.contact.site@gmail.com';
 type P = { params: Promise<{ lang: Lang }> };
 export const generateMetadata = async ({ params }: P) => { const { lang } = await params; return meta(lang, '/advertise-with-us', L(lang, 'Advertise with us', 'Anuncie conosco'), L(lang, 'Send an advertising request to PHARMA LINK.', 'Envie um pedido de publicidade ao PHARMA LINK.')); };
 export default async function Page({ params }: P) {

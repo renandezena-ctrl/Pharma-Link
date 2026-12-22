@@ -8,7 +8,7 @@ Em **Settings > Pages**, escolha **Deploy from a branch**, ramo **gh-pages**, pa
 
 ## O que muda em relação à versão completa
 
-O GitHub Pages só entrega arquivos prontos. Funcionam as páginas, as três ferramentas, as buscas ao vivo e os downloads. **Não funcionam** o contador de visitas, os formulários e a administração, que precisam do servidor e do banco descritos em [PUBLICACAO.md](PUBLICACAO.md). O site avisa isso ao visitante.
+O GitHub Pages só entrega arquivos prontos. Funcionam as páginas, as três ferramentas, as buscas ao vivo e os downloads. **Não funcionam** o contador de visitas e a administração, que precisam do servidor e do banco descritos em [PUBLICACAO.md](PUBLICACAO.md). O site avisa isso ao visitante.
 
 Aqui o conteúdo vem dos arquivos do projeto: notícias em `content/articles.mjs` e itens do radar em `content/radar.json`. O conteúdo gravado em `/admin` não aparece nesta versão.
 

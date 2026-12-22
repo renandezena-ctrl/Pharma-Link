@@ -42,7 +42,6 @@ No painel do Worker, em **Settings > Variables and Secrets**, cadastre:
 | `ADMIN_EMAIL` | texto | e-mail que recebe os pedidos de anúncio |
 | `RESEND_API_KEY` | segredo | chave do Resend, para enviar os avisos |
 | `MAIL_FROM` | texto | remetente, em domínio verificado no Resend |
-| `PUBLIC_CONTACT_EMAIL` | texto, opcional | e-mail exibido na página Contato |
 | `CF_ANALYTICS_TOKEN` | texto, opcional | token do Cloudflare Web Analytics |
 
 Sem os itens de e-mail, os pedidos continuam gravados e visíveis em `/admin`, mas nenhum aviso é enviado.
@@ -57,7 +56,7 @@ Sem os itens de e-mail, os pedidos continuam gravados e visíveis em `/admin`, m
 ## 4. Conferir depois de publicar
 
 - Abra o site em uma janela anônima: o contador deve ir de 0 para 1 e continuar em 1 ao atualizar.
-- Envie uma mensagem em `/contact` e veja se aparece em `/admin` e no e-mail. Em `/advertise-with-us`, confira o endereço de e-mail para anúncios.
+- Em `/contact` e `/advertise-with-us`, confira o endereço de e-mail. Ele fica em `src/lib/contact.ts`.
 - Em `/admin`, importe um artigo do PubMed.
 - Abra as três ferramentas no celular.
 
