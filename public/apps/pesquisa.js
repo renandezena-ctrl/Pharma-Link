@@ -9,14 +9,20 @@
     const c = new AbortController(), k = setTimeout(() => c.abort(), 20000);
     try { const r = await fetch(u, { signal: c.signal }); if (!r.ok) throw Object.assign(Error('http'), { status: r.status }); return await r.json(); } finally { clearTimeout(k); }
   };
-  const doi = (d) => String(d ?? '').toLowerCase().replace(/^https?:\/\/(dx\.)?doi\.org\//, '').trim(), who = (l) => l.filter(Boolean).slice(0, 3).join(', ') + (l.length > 3 ? ' et al.' : '');
+  const doi = (d) => String(d ?? '').toLowerCase().replace(/^https?:\/\/(dx\.)?doi\.org\//, '').trim(), who = (l) => (l = l.filter((n) => n && !/^&|NA;$/.test(n))).slice(0, 3).join(', ') + (l.length > 3 ? ' et al.' : '');
+  const both = (q) => q.split(' ').join(' AND ');
   const BASES = {
+    pubmed: ['PubMed', async (q, y) => {
+      const api = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/', ids = (await get(`${api}esearch.fcgi?db=pubmed&retmode=json&retmax=25&sort=relevance&tool=pharmalink&term=${e(q)}${y ? `&datetype=pdat&mindate=${y}&maxdate=3000` : ''}`)).esearchresult?.idlist ?? [];
+      if (!ids.length) return []; const r = (await get(`${api}esummary.fcgi?db=pubmed&retmode=json&tool=pharmalink&id=${ids.join(',')}`)).result ?? {};
+      return ids.map((i) => r[i]).filter((x) => x?.title).map((x) => ({ title: x.title, doi: doi(x.articleids?.find((a) => a.idtype === 'doi')?.value), url: `https://pubmed.ncbi.nlm.nih.gov/${x.uid}/`, by: who((x.authors || []).map((a) => a.name)), in: x.fulljournalname || x.source, year: +(x.pubdate || '').slice(0, 4) || undefined }));
+    }],
     epmc: ['Europe PMC', async (q, y) => (await get(`https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=25&query=${e(`(${q}) AND (SRC:MED OR SRC:PPR)${y ? ` AND PUB_YEAR:[${y} TO 3000]` : ''}`)}`)).resultList?.result?.map((x) => ({ title: x.title, doi: doi(x.doi), url: x.doi ? '' : `https://europepmc.org/article/${x.source}/${x.id}`, by: who((x.authorString || '').replace(/\.$/, '').split(', ')), in: x.source === 'PPR' ? 'Preprint' : x.journalInfo?.journal?.title, year: +x.pubYear, open: x.isOpenAccess === 'Y', text: x.abstractText })) ?? []],
     openalex: ['OpenAlex', async (q, y) => (await get(`https://api.openalex.org/works?per-page=25&filter=type:article|review|preprint${y ? `,from_publication_date:${y}-01-01` : ''}&select=id,doi,title,publication_year,authorships,primary_location,open_access&search=${e(q)}`)).results?.map((x) => ({ title: x.title, doi: doi(x.doi), url: x.doi ? '' : x.id, by: who((x.authorships || []).map((a) => a.author?.display_name)), in: x.primary_location?.source?.display_name, year: x.publication_year, open: x.open_access?.is_oa })) ?? []],
     crossref: ['Crossref', async (q, y) => (await get(`https://api.crossref.org/works?rows=20&select=DOI,title,author,issued,container-title&filter=type:journal-article${y ? `,from-pub-date:${y}` : ''}&query.bibliographic=${e(q)}`)).message?.items?.map((x) => ({ title: x.title?.[0], doi: doi(x.DOI), by: who((x.author || []).map((a) => [a.given, a.family].filter(Boolean).join(' ') || a.name)), in: x['container-title']?.[0], year: x.issued?.['date-parts']?.[0]?.[0] })) ?? []],
-    doaj: ['DOAJ', async (q, y) => (await get(`https://doaj.org/api/search/articles/${e(`${q}${y ? ` AND bibjson.year:[${y} TO 3000]` : ''}`)}?page=1&pageSize=20`)).results?.map(({ bibjson: x }) => ({ title: x.title, doi: doi(x.identifier?.find((i) => i.type?.toLowerCase() === 'doi')?.id), url: x.link?.find((l) => l.type === 'fulltext')?.url, by: who((x.author || []).map((a) => a.name)), in: x.journal?.title, year: +x.year, open: true, text: x.abstract })) ?? []],
+    doaj: ['DOAJ', async (q, y) => (await get(`https://doaj.org/api/search/articles/${e(`(bibjson.title:(${both(q)}) OR bibjson.keywords:(${both(q)}))${y ? ` AND bibjson.year:[${y} TO 3000]` : ''}`)}?page=1&pageSize=20`)).results?.map(({ bibjson: x }) => ({ title: x.title, doi: doi(x.identifier?.find((i) => i.type?.toLowerCase() === 'doi')?.id), url: x.link?.find((l) => l.type === 'fulltext')?.url, by: who((x.author || []).map((a) => a.name)), in: x.journal?.title, year: +x.year, open: true, text: x.abstract })) ?? []],
   };
-  const MORE = [['PubMed', (q) => `https://pubmed.ncbi.nlm.nih.gov/?term=${q}`], ['SciELO', (q) => `https://search.scielo.org/?q=${q}`], [t('Google Scholar', 'Google Acadêmico'), (q) => `https://scholar.google.com/scholar?q=${q}`], ['BVS / LILACS', (q) => `https://pesquisa.bvsalud.org/portal/?q=${q}`], ['BDTD', (q) => `https://bdtd.ibict.br/vufind/Search/Results?lookfor=${q}`], ['ClinicalTrials.gov', (q) => `https://clinicaltrials.gov/search?term=${q}`], [t('Scopus (subscription)', 'Scopus (assinatura)'), () => 'https://www.scopus.com/'], [t('Web of Science (subscription)', 'Web of Science (assinatura)'), () => 'https://www.webofscience.com/']];
+  const MORE = [['SciELO', (q) => `https://search.scielo.org/?q=${q}`], [t('Google Scholar', 'Google Acadêmico'), (q) => `https://scholar.google.com/scholar?q=${q}`], ['BVS / LILACS', (q) => `https://pesquisa.bvsalud.org/portal/?q=${q}`], ['BDTD', (q) => `https://bdtd.ibict.br/vufind/Search/Results?lookfor=${q}`], ['ClinicalTrials.gov', (q) => `https://clinicaltrials.gov/search?term=${q}`], [t('Scopus (subscription)', 'Scopus (assinatura)'), () => 'https://www.scopus.com/'], [t('Web of Science (subscription)', 'Web of Science (assinatura)'), () => 'https://www.webofscience.com/']];
   // Portuguese names of active ingredients and common subjects are searched in English, the language of most records.
   let names;
   const english = async (q) => {
@@ -47,11 +53,11 @@
   const merge = (lists) => {
     const all = [], by = new Map();
     for (let i = 0; lists.some((l) => l[1][i]); i++) for (const [k, l] of lists) {
-      const x = l[i]; if (!x?.title) continue; const title = strip(x.title).replace(/\.$/, ''), a = x.doi && 'd' + x.doi, b = 't' + plain(title).replace(/\W/g, '').slice(0, 120), old = (a && by.get(a)) || by.get(b);
-      if (old) { old.bases.add(k); old.open ||= x.open; old.text ||= strip(x.text); old.doi ||= x.doi; if (a) by.set(a, old); continue; }
-      const n = { ...x, title, text: strip(x.text), bases: new Set([k]) }; all.push(n); if (a) by.set(a, n); by.set(b, n);
+      const x = l[i]; if (!x?.title) continue; const title = strip(x.title).replace(/\.$/, ''), a = x.doi && 'd' + x.doi, b = 't' + plain(title).replace(/\W/g, '').slice(0, 120), twin = by.get(b), old = (a && by.get(a)) || (twin && (!a || !twin.doi || (b.length > 40 && Math.abs((twin.year || 0) - (x.year || 0)) < 2)) ? twin : null);
+      if (old) { old.bases.add(k); old.open ||= x.open; old.text ||= strip(x.text); old.doi ||= x.doi; old.score += 1 / (i + 5); if (a) by.set(a, old); continue; }
+      const n = { ...x, title, text: strip(x.text), bases: new Set([k]), score: 1 / (i + 5) }; all.push(n); if (a) by.set(a, n); by.set(b, n);
     }
-    return all;
+    return all.sort((a, b) => b.score - a.score); // papers high up in several databases come first
   };
   const item = (x) => {
     const text = x.text ? el('p', 'mt-2 leading-relaxed text-slate', x.text.length > 280 ? x.text.slice(0, 280).replace(/\s\S*$/, '') + '…' : x.text) : null;

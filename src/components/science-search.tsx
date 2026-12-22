@@ -6,7 +6,7 @@ export default function ScienceSearch({ lang }: { lang: Lang }) {
   return (
     <section className="band bg-mist" id="pesquisa"><div className="wrap">
       <h2 className="h2">{t('Search scientific databases', 'Pesquise em bases científicas')}</h2>
-      <p className="lead mt-3">{t('One search in Europe PMC (with PubMed papers and preprints), OpenAlex, Crossref and DOAJ. For active ingredients, also the molecule data from PubChem and ChEMBL.', 'Uma só busca no Europe PMC (com artigos do PubMed e preprints), OpenAlex, Crossref e DOAJ. Para ativos, também os dados da molécula no PubChem e no ChEMBL.')}</p>
+      <p className="lead mt-3">{t('One search in PubMed, Europe PMC, OpenAlex, Crossref and DOAJ. For active ingredients, also the molecule data from PubChem and ChEMBL.', 'Uma só busca no PubMed, Europe PMC, OpenAlex, Crossref e DOAJ. Para ativos, também os dados da molécula no PubChem e no ChEMBL.')}</p>
       <form id="sci-form" className="mt-8 grid items-end gap-4 sm:grid-cols-[2fr_1fr_auto]">
         <label className="field">{t('Active ingredient or subject', 'Ativo ou tema')}<input type="search" name="sci" required maxLength={120} /></label>
         <label className="field">{t('Published', 'Publicação')}<select name="since" defaultValue=""><option value="">{t('Any year', 'Qualquer ano')}</option><option value="1">{t('Last 2 years', 'Últimos 2 anos')}</option><option value="4">{t('Last 5 years', 'Últimos 5 anos')}</option><option value="9">{t('Last 10 years', 'Últimos 10 anos')}</option></select></label>
