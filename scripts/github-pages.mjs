@@ -1,9 +1,10 @@
 // Builds the GitHub Pages copy of the site in ./pages, from 'npm run build' plus the files in content/.
-// GitHub Pages has no server: the visit counter, the forms and /admin say so instead of pretending to work.
+// GitHub Pages has no server: visits are counted by GoatCounter (scripts/goatcounter.mjs) and /admin does not exist here.
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import http from 'node:http';
 import articles from '../content/articles.mjs';
+import { counter } from './goatcounter.mjs';
 const root = new URL('..', import.meta.url).pathname, out = root + 'pages/', from = 'http://localhost:3105';
 const [owner, repo] = (process.env.GITHUB_REPOSITORY ?? 'renandezena-ctrl/Pharma-Link').split('/');
 const site = (process.env.PAGES_URL ?? `https://${owner.toLowerCase()}.github.io/${repo}`).replace(/\/$/, ''), base = new URL(site + '/').pathname;
@@ -30,7 +31,8 @@ try {
     h = h.replace(/href="(\/[^"]*)"/g, (_, x) => { const [p, q = ''] = x.split(/(?=[#?])/); return known.has(p) ? `href="${up}${slash(p).slice(1) || (up ? '' : './')}${q}"` : `href="${up}${x.slice(1)}"`; });
     // Canonical and language links are absolute; folders on GitHub Pages end with a slash.
     h = h.replaceAll(/(<link[^>]+rel="(?:canonical|alternate)"[^>]+href=")([^"]+)"/g, (m, a, x) => (x.startsWith(site) ? `${a}${slash(x)}"` : m));
-    return h.replace('</body>', `<script>window.PL_BASE='${up}'</script><script src="${up}static.js"></script>${tool ? `<script src="${up}apps/platform.js"></script><script src="${up}apps/${tool}/app.js"></script>` : ''}</body>`).replace('<html ', `<html data-pt="${pt ? 1 : 0}" `);
+    // The counter goes last, so that PL_GC exists only after it: static.js is added before it and waits for the page to load.
+    return counter(h.replace('</body>', `<script>window.PL_BASE='${up}'</script><script src="${up}static.js"></script>${tool ? `<script src="${up}apps/platform.js"></script><script src="${up}apps/${tool}/app.js"></script>` : ''}</body>`).replace('<html ', `<html data-pt="${pt ? 1 : 0}" `), u);
   };
   const write = (p, h) => { fs.mkdirSync(out + p, { recursive: true }); fs.writeFileSync(`${out}${p}index.html`, h); };
   for (const u of urls) { const p = slash(u).slice(1); write(p, page(await get(u), '../'.repeat(p.split('/').length - 1), u)); }
