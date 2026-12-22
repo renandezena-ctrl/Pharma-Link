@@ -2,7 +2,7 @@ export const PLATFORMS = [
   { id: 'radar', path: '/radar-regulatorio', no: '01', name: 'Radar Regulatório', color: '#00754a',
     en: { sub: 'Regulatory Radar', text: 'Regulatory intelligence that monitors national and international agencies, legislative updates, technical guidelines and pharmaceutical regulatory requirements.', cta: 'ACCESS REGULATORY RADAR', feats: ['ANVISA, FDA, European Union and ICH on one radar', 'Impact and time horizon for each item', 'Upcoming milestones and recommended action', 'Your own items, saved in your browser'] },
     pt: { sub: 'Inteligência regulatória', text: 'Sistema de inteligência regulatória para monitoramento de agências reguladoras nacionais e internacionais, atualizações legislativas, diretrizes técnicas e requisitos regulatórios farmacêuticos.', cta: 'ACESSAR RADAR REGULATÓRIO', feats: ['ANVISA, FDA, União Europeia e ICH em um só radar', 'Impacto e horizonte de tempo de cada item', 'Próximos marcos e ação recomendada', 'Seus próprios itens, salvos no seu navegador'] } },
-  { id: 'patents', path: '/avalia-patentes', no: '02', name: 'Avalia Patentes', color: '#0b5a43',
+  { id: 'patents', path: '/avalia-patentes', no: '02', name: 'Avalia Patentes', color: '#5b2a9d',
     en: { sub: 'Patent Analysis', text: 'Technology intelligence and pharmaceutical patent analysis, to investigate intellectual property, technologies, development opportunities and innovation trends.', cta: 'ACCESS PATENT ANALYSIS', feats: ['Brazilian patent office (INPI) and FDA Orange Book data', 'Expiry calendar for Brazil and the United States', 'Search in open patent, literature and trial databases', 'Patentability, freedom to operate and validity assessments'] },
     pt: { sub: 'Análise de patentes', text: 'Plataforma de inteligência tecnológica e análise de patentes farmacêuticas, permitindo investigar propriedade intelectual, tecnologias, oportunidades de desenvolvimento e tendências de inovação.', cta: 'ACESSAR ANÁLISE DE PATENTES', feats: ['Bases do INPI e do Orange Book da FDA', 'Calendário de vencimentos no Brasil e nos EUA', 'Busca em bases abertas de patentes, artigos e ensaios', 'Avaliação de patenteabilidade, FTO e validade'] } },
   { id: 'api', path: '/prospecta-ifa', no: '03', name: 'Prospecta IFA', color: '#1a3fd6',
@@ -11,11 +11,12 @@ export const PLATFORMS = [
 ] as const;
 type Text = { name?: string; sub: string; text: string; cta: string; feats: readonly string[] };
 /** Everything shown on the Platforms page: the three tools above plus the news and the scientific search. */
+export const cardColor = (id: string) => CARDS.find((c) => c.id === id)?.color;
 export const CARDS: readonly { id: string; path: string; name: string; color: string; en: Text; pt: Text }[] = [...PLATFORMS,
-  { id: 'news', path: '/scientific-news', name: 'Notícias Científicas', color: '#0a1c40',
+  { id: 'news', path: '/scientific-news', name: 'Notícias Científicas', color: '#0e6377',
     en: { name: 'Scientific News', sub: 'Science and industry', text: 'Short, sourced texts on pharmaceutical science, technology and regulation, in English and Portuguese.', cta: 'READ THE NEWS', feats: ['Summaries of recent research', 'News from ANVISA, the European Union and ICH', 'Filter by topic, from solid state to patents', 'Link to the original source of each text'] },
     pt: { sub: 'Ciência e indústria', text: 'Textos curtos e com fonte sobre ciência, tecnologia e regulação farmacêutica, em português e em inglês.', cta: 'LER AS NOTÍCIAS', feats: ['Resumos de pesquisas recentes', 'Novidades da ANVISA, União Europeia e ICH', 'Filtro por tema, do estado sólido às patentes', 'Link para a fonte original de cada texto'] } },
-  { id: 'search', path: '/scientific-search', name: 'Consulta Bibliográfica', color: '#0f5f8c',
+  { id: 'search', path: '/scientific-search', name: 'Consulta Bibliográfica', color: '#a3195b',
     en: { name: 'Literature Search', sub: 'Papers and molecules', text: 'One search across several scientific databases, with repeated papers merged and the data of the molecule when you look for an active ingredient.', cta: 'SEARCH THE DATABASES', feats: ['PubMed, Europe PMC, OpenAlex, Crossref and DOAJ', 'Molecule data from PubChem and ChEMBL', 'Terms in Portuguese are searched in English', 'Filter by year and by database'] },
     pt: { sub: 'Artigos e moléculas', text: 'Uma só busca em várias bases científicas, sem artigos repetidos e com os dados da molécula quando você procura um ativo.', cta: 'PESQUISAR NAS BASES', feats: ['PubMed, Europe PMC, OpenAlex, Crossref e DOAJ', 'Dados da molécula no PubChem e no ChEMBL', 'Termos em português buscados em inglês', 'Filtro por ano e por base'] } },
 ];

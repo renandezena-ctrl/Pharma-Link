@@ -3,6 +3,7 @@ import AdSlot from '@/components/ads';
 import { ArticleItem, PageHead } from '@/components/ui';
 import { getArticles } from '@/lib/content';
 import { href, L, type Lang } from '@/lib/i18n';
+import { cardColor } from '@/lib/platforms';
 import { meta } from '@/lib/seo';
 import { CATEGORIES } from '@/lib/taxonomy';
 type P = { params: Promise<{ lang: Lang }>; searchParams: Promise<{ topic?: string; q?: string; page?: string }> };
@@ -15,7 +16,7 @@ export default async function Page({ params, searchParams }: P) {
   const pages = Math.max(1, Math.ceil(list.length / PER)), page = Math.min(pages, Math.max(1, Math.trunc(Number(s.page)) || 1));
   const to = (p: number) => `${href(lang, '/scientific-news')}?${new URLSearchParams({ ...(topic && { topic }), ...(q && { q }), page: String(p) })}`;
   return (<>
-    <PageHead lang={lang} title={t('Scientific & industry news', 'Notícias científicas e da indústria')} text={t('Short, sourced texts on pharmaceutical science, technology and regulation.', 'Textos curtos e com fonte sobre ciência, tecnologia e regulação farmacêutica.')} />
+    <PageHead lang={lang} color={cardColor('news')} title={t('Scientific & industry news', 'Notícias científicas e da indústria')} text={t('Short, sourced texts on pharmaceutical science, technology and regulation.', 'Textos curtos e com fonte sobre ciência, tecnologia e regulação farmacêutica.')} />
     <section className="band"><div className="wrap">
       <form className="mb-12 grid items-end gap-4 sm:grid-cols-[1fr_1fr_auto]"><label className="field">{t('Search', 'Buscar')}<input type="search" name="q" defaultValue={q} /></label>
         <label className="field">{t('Topic', 'Tema')}<select name="topic" defaultValue={topic}><option value="">{t('All topics', 'Todos os temas')}</option>{CATEGORIES.map((c) => <option key={c.id} value={c.id}>{c[lang]}</option>)}</select></label><button className="btn">{t('Show', 'Mostrar')}</button></form>

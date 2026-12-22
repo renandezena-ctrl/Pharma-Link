@@ -8,11 +8,11 @@ import { Logo } from './logo';
 
 export const JsonLd = ({ data }: { data: object }) => <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }} />;
 
-export function PageHead({ lang, title, text, children }: { lang: Lang; title: string; text?: string; children?: React.ReactNode }) {
+export function PageHead({ lang, title, text, color, children }: { lang: Lang; title: string; text?: string; color?: string; children?: React.ReactNode }) {
   return (
-    <section className="bg-navy py-12 text-white sm:py-16"><div className="wrap">
+    <section className="bg-navy py-12 text-white sm:py-16" style={color ? { background: color } : undefined}><div className="wrap">
       <Link className="inline-flex min-h-11 items-center underline underline-offset-4" href={href(lang, '/')}>{L(lang, 'Back to home', 'Voltar ao início')}</Link>
-      <h1 className="h1 mt-3 max-w-[24ch]">{title}</h1>{text && <p className="mt-5 max-w-[62ch] text-lg leading-relaxed text-[#d5e3f8]">{text}</p>}{children}</div></section>);
+      <h1 className="h1 mt-3 max-w-[24ch]">{title}</h1>{text && <p className={`mt-5 max-w-[62ch] text-lg leading-relaxed ${color ? 'text-white' : 'text-[#d5e3f8]'}`}>{text}</p>}{children}</div></section>);
 }
 export function ArticleItem({ a, lang, big = false }: { a: Article; lang: Lang; big?: boolean }) {
   const ad = a.kind === 'sponsored';

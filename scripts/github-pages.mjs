@@ -30,6 +30,7 @@ try {
     h = h.replace(/<script\b(?![^>]*application\/(?:ld\+)?json)[^>]*>[\s\S]*?<\/script>/g, '').replace(/<link[^>]+rel="(?:preload|modulepreload)"[^>]*>/g, '');
     h = h.replace(/\/_next\/static\/(chunks|media)\/([\w.~-]+)(\?[^"')]*)?/g, (_, d, f) => { if (d === 'chunks') { css.add(f); return `${up}static/${f}`; } media(f); return `${up}static/media/${f}`; });
     h = h.replace(/href="(\/[^"]*)"/g, (_, x) => { const [p, q = ''] = x.split(/(?=[#?])/); return known.has(p) ? `href="${up}${slash(p).slice(1) || (up ? '' : './')}${q}"` : `href="${up}${x.slice(1)}"`; });
+    h = h.replace(/(href="[^"]*apps\/\w+\/style\.css)"/g, `$1?v=${ver}"`);
     // Canonical and language links are absolute; folders on GitHub Pages end with a slash.
     h = h.replaceAll(/(<link[^>]+rel="(?:canonical|alternate)"[^>]+href=")([^"]+)"/g, (m, a, x) => (x.startsWith(site) ? `${a}${slash(x)}"` : m));
     // The counter goes last, so that PL_GC exists only after it: static.js is added before it and waits for the page to load.
