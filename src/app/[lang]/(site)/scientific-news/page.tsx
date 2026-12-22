@@ -7,7 +7,7 @@ import { meta } from '@/lib/seo';
 import { CATEGORIES } from '@/lib/taxonomy';
 type P = { params: Promise<{ lang: Lang }>; searchParams: Promise<{ topic?: string; q?: string; page?: string }> };
 export const generateMetadata = async ({ params }: P) => { const { lang } = await params; return meta(lang, '/scientific-news', L(lang, 'Scientific and pharmaceutical industry news', 'Notícias científicas e da indústria farmacêutica'), L(lang, 'Pharmaceutical development, solid state, APIs, excipients, analytical equipment, regulation and patents, with sources.', 'Desenvolvimento farmacêutico, estado sólido, IFAs, excipientes, equipamentos analíticos, regulação e patentes, com fontes.')); };
-const PER = 12;
+const PER = Number(process.env.NEWS_PER_PAGE) || 12; // the GitHub Pages copy shows everything on one page
 export default async function Page({ params, searchParams }: P) {
   const { lang } = await params, s = await searchParams, t = (en: string, pt: string) => L(lang, en, pt), all = await getArticles();
   const topic = CATEGORIES.some((c) => c.id === s.topic) ? s.topic! : '', q = String(s.q ?? '').slice(0, 100), n = q.toLowerCase();

@@ -7,6 +7,7 @@ Inclui site institucional em inglês (`/`) e português (`/pt`), Radar Regulató
 | Para | Leia |
 |---|---|
 | Colocar no ar: banco, hospedagem, domínio, e-mail | [docs/PUBLICACAO.md](docs/PUBLICACAO.md) |
+| Usar o GitHub Pages | [docs/GITHUB-PAGES.md](docs/GITHUB-PAGES.md) |
 | Publicar notícias, empresas e anúncios | [docs/ADMINISTRACAO.md](docs/ADMINISTRACAO.md) |
 | Repetir os testes | [docs/TESTES.md](docs/TESTES.md) |
 
