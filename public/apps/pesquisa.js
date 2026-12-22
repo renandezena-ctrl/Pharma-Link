@@ -13,6 +13,13 @@
   };
   const doi = (d) => String(d ?? '').toLowerCase().replace(/^https?:\/\/(dx\.)?doi\.org\//, '').trim(), who = (l) => (l = l.filter((n) => n && !/^&|NA;$/.test(n))).slice(0, 3).join(', ') + (l.length > 3 ? ' et al.' : '');
   const both = (q) => q.split(' ').join(' AND ');
+  // SciELO and the chosen journals are read through OpenAlex, in the words typed and in English.
+  const small = /^(de|da|do|das|dos|e|em|com|por|para|a|o|as|os|na|no|the|of|and|in|or|not)$/i, terms = (s) => s.replace(/,/g, ' ').split(/\s+/).filter((w) => w && !small.test(w)).join(' ');
+  const works = async (where, q, y, raw) => {
+    const s = [...new Set([raw, q].map(terms))].filter(Boolean); if (!s.length) return [];
+    return (await get(`https://api.openalex.org/works?per-page=25&select=id,doi,title,publication_year,authorships,primary_location,open_access&filter=${where}${y ? `,from_publication_date:${y}-01-01` : ''},title_and_abstract.search:${e(s.map((x) => `(${x})`).join(' OR '))}`)).results?.map(paper) ?? [];
+  };
+  const paper = (x) => ({ title: x.title, doi: doi(x.doi), url: x.doi ? '' : x.primary_location?.landing_page_url || x.id, by: who((x.authorships || []).map((a) => a.author?.display_name)), in: x.primary_location?.source?.display_name, year: x.publication_year, open: x.open_access?.is_oa });
   const BASES = {
     pubmed: ['PubMed', async (q, y) => {
       const api = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/', ids = (await get(`${api}esearch.fcgi?db=pubmed&retmode=json&retmax=25&sort=relevance&tool=pharmalink&term=${e(q)}${y ? `&datetype=pdat&mindate=${y}&maxdate=3000` : ''}`)).esearchresult?.idlist ?? [];
@@ -20,11 +27,16 @@
       return ids.map((i) => r[i]).filter((x) => x?.title).map((x) => ({ title: x.title, doi: doi(x.articleids?.find((a) => a.idtype === 'doi')?.value), url: `https://pubmed.ncbi.nlm.nih.gov/${x.uid}/`, by: who((x.authors || []).map((a) => a.name)), in: x.fulljournalname || x.source, year: +(x.pubdate || '').slice(0, 4) || undefined }));
     }],
     epmc: ['Europe PMC', async (q, y) => (await get(`https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&pageSize=25&query=${e(`(${q}) AND (SRC:MED OR SRC:PPR)${y ? ` AND PUB_YEAR:[${y} TO 3000]` : ''}`)}`)).resultList?.result?.map((x) => ({ title: x.title, doi: doi(x.doi), url: x.doi ? '' : `https://europepmc.org/article/${x.source}/${x.id}`, by: who((x.authorString || '').replace(/\.$/, '').split(', ')), in: x.source === 'PPR' ? 'Preprint' : x.journalInfo?.journal?.title, year: +x.pubYear, open: x.isOpenAccess === 'Y', text: x.abstractText })) ?? []],
-    openalex: ['OpenAlex', async (q, y) => (await get(`https://api.openalex.org/works?per-page=25&filter=type:article|review|preprint${y ? `,from_publication_date:${y}-01-01` : ''}&select=id,doi,title,publication_year,authorships,primary_location,open_access&search=${e(q)}`)).results?.map((x) => ({ title: x.title, doi: doi(x.doi), url: x.doi ? '' : x.id, by: who((x.authorships || []).map((a) => a.author?.display_name)), in: x.primary_location?.source?.display_name, year: x.publication_year, open: x.open_access?.is_oa })) ?? []],
+    openalex: ['OpenAlex', async (q, y) => (await get(`https://api.openalex.org/works?per-page=25&filter=type:article|review|preprint${y ? `,from_publication_date:${y}-01-01` : ''}&select=id,doi,title,publication_year,authorships,primary_location,open_access&search=${e(q)}`)).results?.map(paper) ?? []],
     crossref: ['Crossref', async (q, y) => (await get(`https://api.crossref.org/works?rows=20&mailto=pharma.link.contact.site@gmail.com&select=DOI,title,author,issued,container-title&filter=type:journal-article${y ? `,from-pub-date:${y}` : ''}&query.bibliographic=${e(q)}`)).message?.items?.map((x) => ({ title: x.title?.[0], doi: doi(x.DOI), by: who((x.author || []).map((a) => [a.given, a.family].filter(Boolean).join(' ') || a.name)), in: x['container-title']?.[0], year: x.issued?.['date-parts']?.[0]?.[0] })) ?? []],
     doaj: ['DOAJ', async (q, y) => (await get(`https://doaj.org/api/search/articles/${e(`${q.includes(' ') ? `(bibjson.title:(${both(q)}) OR bibjson.keywords:(${both(q)}))` : `bibjson.title:${q}`}${y ? ` AND bibjson.year:[${y} TO 3000]` : ''}`)}?page=1&pageSize=20`)).results?.map(({ bibjson: x }) => ({ title: x.title, doi: doi(x.identifier?.find((i) => i.type?.toLowerCase() === 'doi')?.id), url: x.link?.find((l) => l.type === 'fulltext')?.url, by: who((x.author || []).map((a) => a.name)), in: x.journal?.title, year: +x.year, open: true, text: x.abstract })) ?? []],
+    scielo: ['SciELO', (q, y, raw) => works('doi_starts_with:10.1590', q, y, raw)],
+    br: [t('Brazilian journals', 'Revistas brasileiras'), (q, y, raw) => works(`open_access.is_oa:true,primary_location.source.issn:${f.dataset.br}`, q, y, raw)],
+    world: [t('International journals', 'Revistas internacionais'), (q, y) => works(`open_access.is_oa:true,primary_location.source.issn:${f.dataset.world}`, q, y, q)],
   };
-  const MORE = [['SciELO', (q) => `https://search.scielo.org/?q=${q}`], [t('Google Scholar', 'Google Acadêmico'), (q) => `https://scholar.google.com/scholar?q=${q}`], ['BVS / LILACS', (q) => `https://pesquisa.bvsalud.org/portal/?q=${q}`], ['BDTD', (q) => `https://bdtd.ibict.br/vufind/Search/Results?lookfor=${q}`], ['ClinicalTrials.gov', (q) => `https://clinicaltrials.gov/search?term=${q}`], [t('Scopus (subscription)', 'Scopus (assinatura)'), () => 'https://www.scopus.com/'], [t('Web of Science (subscription)', 'Web of Science (assinatura)'), () => 'https://www.webofscience.com/']];
+  // These have no open search service for other sites, so the same search opens there.
+  const DIRECT = [[t('Google Scholar', 'Google Acadêmico'), (q) => `https://scholar.google.com/scholar?hl=${pt ? 'pt-BR' : 'en'}&q=${q}`], ['LILACS', (q) => `https://pesquisa.bvsalud.org/portal/?lang=${pt ? 'pt' : 'en'}&q=${q}&filter%5Bdb%5D%5B%5D=LILACS`], ['SciELO', (q) => `https://search.scielo.org/?lang=${pt ? 'pt' : 'en'}&q=${q}`]];
+  const MORE = [['BDTD', (q) => `https://bdtd.ibict.br/vufind/Search/Results?lookfor=${q}`], ['ClinicalTrials.gov', (q) => `https://clinicaltrials.gov/search?term=${q}`], [t('Scopus (subscription)', 'Scopus (assinatura)'), () => 'https://www.scopus.com/'], [t('Web of Science (subscription)', 'Web of Science (assinatura)'), () => 'https://www.webofscience.com/']];
   // Portuguese names of active ingredients and common subjects are searched in English, the language of most records.
   let names;
   const english = async (q) => {
@@ -71,11 +83,12 @@
     ev?.preventDefault(); const raw = f.elements.sci.value.replace(/["():[\]{}\\/^~*?!+|&]/g, ' ').replace(/\s+/g, ' ').trim(); if (!raw) { f.elements.sci.focus(); return; }
     const me = ++run, year = f.elements.since.value ? new Date().getFullYear() - Number(f.elements.since.value) : 0, btn = f.querySelector('button[type=submit]');
     const keys = Object.keys(BASES), state = el('p', 'text-lg font-semibold', t('Searching the databases…', 'Consultando as bases…')); state.setAttribute('role', 'status'); out.replaceChildren(state); btn.disabled = true;
-    const q = await english(raw), mol = molecule(q).catch(() => null), rs = await Promise.allSettled(keys.map((k) => BASES[k][1](q, year))); if (me !== run) return; btn.disabled = false;
+    const q = await english(raw), mol = molecule(q).catch(() => null), rs = await Promise.allSettled(keys.map((k) => BASES[k][1](q, year, raw))); if (me !== run) return; btn.disabled = false;
     const bad = keys.filter((_, i) => rs[i].status === 'rejected'), good = keys.map((k, i) => [k, rs[i].value]).filter(([, l]) => l), all = merge(good).filter((x) => !year || !x.year || x.year >= year);
     state.textContent = bad.length === keys.length ? t('The databases did not answer. Try again in a moment.', 'As bases não responderam. Tente de novo em instantes.') : all.length ? t(`${all.length} papers found`, `${all.length} ${all.length === 1 ? 'artigo encontrado' : 'artigos encontrados'}`) : t('Nothing found. Try fewer words or the name in English.', 'Nada encontrado. Tente menos palavras ou o nome em inglês.');
     if (q !== raw) out.append(el('p', 'mt-1 text-slate', t('Searched in English as: ', 'Buscamos em inglês como: '), el('b', '', q)));
     if (bad.length && bad.length < keys.length) out.append(el('p', 'mt-1 text-slate', t('No answer now from: ', 'Sem resposta agora: '), bad.map((k) => BASES[k][0]).join(', ') + '.'));
+    out.append(el('div', 'mt-6 flex flex-wrap items-center gap-3', el('p', 'font-semibold', t('Open this search in:', 'Abrir esta busca em:')), ...DIRECT.map(([n, u]) => link(u(e(raw)), n, 'btn-line bg-white'))));
     const spot = el('div', 'mt-6'); out.append(spot); mol.then((m) => { if (m && me === run) spot.append(card(m)); });
     if (all.length) {
       const on = new Set(good.map(([k]) => k)), list = el('ul'), more = el('button', 'btn-line mt-4', t('Show more', 'Mostrar mais')), order = el('select'); more.type = 'button'; let n = 10;
@@ -85,7 +98,7 @@
       const field = el('label', 'field', t('Order', 'Ordem'), order), set = el('fieldset', 'flex flex-wrap items-center gap-x-6', el('legend', 'text-[15px] font-semibold', t('Show results from', 'Mostrar resultados de')), ...boxes);
       order.addEventListener('change', paint); more.addEventListener('click', () => { n += 15; paint(); }); out.append(el('div', 'mb-4 flex flex-wrap items-end justify-between gap-6', set, field), list, more); paint();
     }
-    out.append(el('div', 'mt-10', el('h3', 'text-lg font-bold', t('Continue in other databases', 'Continue em outras bases')), el('p', 'mt-2 flex flex-wrap gap-x-6 gap-y-3', ...MORE.map(([n, u]) => link(u(e(['SciELO', 'BDTD', 'BVS / LILACS'].includes(n) ? raw : q)), n)))));
+    out.append(el('div', 'mt-10', el('h3', 'text-lg font-bold', t('Continue in other databases', 'Continue em outras bases')), el('p', 'mt-2 flex flex-wrap gap-x-6 gap-y-3', ...MORE.map(([n, u]) => link(u(e(n === 'BDTD' ? raw : q)), n)))));
   };
   const asked = new URLSearchParams(location.search).get('q'); if (asked) { f.elements.sci.value = asked.slice(0, 120); search(); } // links such as ?q=metformina
   f.addEventListener('submit', search); for (const b of document.querySelectorAll('[data-sci]')) b.addEventListener('click', () => { f.elements.sci.value = b.dataset.sci; search(); });
