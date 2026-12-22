@@ -40,7 +40,7 @@ export default async function Home({ params }: P) {
         <StatsPanel lang={lang} /></div></section>
 
       <section id="platforms" className="band bg-mist"><div className="wrap">
-        <h2 className="h2">{t('Our intelligence platforms', 'Nossas plataformas de inteligência')}</h2><p className="lead mt-4 mb-10">{t('Three independent tools, free and open. No registration.', 'Três ferramentas independentes, gratuitas e abertas. Sem cadastro.')}</p>
+        <h2 className="h2">{t('Our intelligence platforms', 'Nossas plataformas de inteligência')}</h2><p className="lead mt-4 mb-10">{t('Three tools, scientific news and a search in several databases. Free, open and with no registration.', 'Três ferramentas, notícias científicas e uma pesquisa em várias bases. Tudo gratuito, aberto e sem cadastro.')}</p>
         <PlatformCards lang={lang} /></div></section>
 
       <section className="band"><div className="wrap">

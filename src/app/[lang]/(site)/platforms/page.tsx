@@ -3,15 +3,17 @@ import { PageHead } from '@/components/ui';
 import { L, type Lang } from '@/lib/i18n';
 import { meta } from '@/lib/seo';
 type P = { params: Promise<{ lang: Lang }> };
-export const generateMetadata = async ({ params }: P) => { const { lang } = await params; return meta(lang, '/platforms', L(lang, 'Our intelligence platforms', 'Nossas plataformas'), L(lang, 'Regulatory intelligence, pharmaceutical patents and API market intelligence in three free tools.', 'Inteligência regulatória, patentes farmacêuticas e mercado de IFA em três ferramentas gratuitas.')); };
+export const generateMetadata = async ({ params }: P) => { const { lang } = await params; return meta(lang, '/platforms', L(lang, 'Our intelligence platforms', 'Nossas plataformas'), L(lang, 'Regulatory intelligence, pharmaceutical patents and API market intelligence, scientific news and a search in several databases, all free.', 'Inteligência regulatória, patentes farmacêuticas e mercado de IFA, notícias científicas e pesquisa em várias bases, tudo gratuito.')); };
 export default async function Page({ params }: P) {
   const { lang } = await params, t = (en: string, pt: string) => L(lang, en, pt);
   const src: [string, string][] = [
     ['Radar Regulatório', t('ANVISA, FDA, European Commission, EMA and ICH publications. Each item links to the source and shows when it was last checked.', 'Publicações da ANVISA, FDA, Comissão Europeia, EMA e ICH. Cada item traz o link da fonte e a data da última conferência.')],
     ['Avalia Patentes', t('INPI open data of 12 December 2026 and FDA Orange Book of 11 December 2026. Live queries to Europe PMC, ClinicalTrials.gov and OpenAlex.', 'Dados abertos do INPI de 12/12/2026 e Orange Book da FDA de 11/12/2026. Consultas ao vivo ao Europe PMC, ClinicalTrials.gov e OpenAlex.')],
-    ['Prospecta IFA', t('FDA drug master file list for the third quarter of 2026, EDQM certificates and ANVISA open data downloaded on 18 December 2026.', 'Lista de DMFs da FDA do 3º trimestre de 2026, certificados do EDQM e dados abertos da ANVISA baixados em 18/12/2026.')]];
+    ['Prospecta IFA', t('FDA drug master file list for the third quarter of 2026, EDQM certificates and ANVISA open data downloaded on 18 December 2026.', 'Lista de DMFs da FDA do 3º trimestre de 2026, certificados do EDQM e dados abertos da ANVISA baixados em 18/12/2026.')],
+    [t('Scientific News', 'Notícias Científicas'), t('Texts written from papers and official announcements. Each one links to its source.', 'Textos escritos a partir de artigos e comunicados oficiais. Cada um traz o link da fonte.')],
+    [t('Scientific Search', 'Pesquisa Científica'), t('Live queries to PubMed, Europe PMC, OpenAlex, Crossref, DOAJ, PubChem and ChEMBL.', 'Consultas ao vivo ao PubMed, Europe PMC, OpenAlex, Crossref, DOAJ, PubChem e ChEMBL.')]];
   return (<>
     <PageHead lang={lang} title={t('Our intelligence platforms', 'Nossas plataformas de inteligência')} text={t('Open any of them and start. What you save, such as assessments and supplier lists, stays in your own browser.', 'Abra qualquer uma e comece. O que você salva, como avaliações e listas de fornecedores, fica no seu próprio navegador.')} />
-    <section className="band bg-mist"><div className="wrap"><PlatformCards lang={lang} />{lang === 'en' && <p className="mt-6 text-slate">The tools currently have a Portuguese interface.</p>}</div></section>
+    <section className="band bg-mist"><div className="wrap"><PlatformCards lang={lang} />{lang === 'en' && <p className="mt-6 text-slate">The three tools in the first row currently have a Portuguese interface.</p>}</div></section>
     <section className="band"><div className="wrap"><h2 className="h2">{t('Where the data comes from', 'De onde vêm os dados')}</h2><dl className="mt-8 grid gap-8 md:grid-cols-3">{src.map(([a, b]) => <div key={a}><dt className="font-display text-xl font-bold">{a}</dt><dd className="mt-2 leading-relaxed text-slate">{b}</dd></div>)}</dl></div></section></>);
 }
