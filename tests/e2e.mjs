@@ -24,7 +24,7 @@ try {
   for (let i = 0; i < 4; i++) { await p.reload(); await wait(250); }
   let s = await stats(); ok(s.total === 1 && s.unique === 1 && s.today === 1 && s.month === 1, 'refreshing does not add visits', JSON.stringify(s));
   // ----- pages, both languages -----
-  const paths = ['/', '/platforms', '/scientific-news', '/scientific-news/ich-q1-stability-step-4', '/industry-partners', '/advertising', '/advertise-with-us', '/contact', '/about', '/statistics', '/privacy', '/terms', '/radar-regulatorio', '/avalia-patentes', '/prospecta-ifa'], titles = new Set();
+  const paths = ['/', '/platforms', '/scientific-news', '/scientific-news/ich-q1-stability-step-4', '/scientific-search', '/industry-partners', '/advertising', '/advertise-with-us', '/contact', '/about', '/statistics', '/privacy', '/terms', '/radar-regulatorio', '/avalia-patentes', '/prospecta-ifa'], titles = new Set();
   for (const l of ['', '/pt']) for (const u of paths) {
     const url = l + (u === '/' && l ? '' : u) || '/', r = await fetch(B + url), h = await r.text(), g = (re) => h.match(re)?.[1];
     const t = g(/<title>(.*?)<\/title>/), can = g(/rel="canonical" href="(.*?)"/), d = g(/name="description" content="(.*?)"/);

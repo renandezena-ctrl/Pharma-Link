@@ -14,6 +14,7 @@ export const NAV: { path: string; en: string; pt: string }[] = [
   { path: '/avalia-patentes', en: 'Patent Intelligence', pt: 'Inteligência de Patentes' },
   { path: '/prospecta-ifa', en: 'API Market', pt: 'Mercado de IFA' },
   { path: '/scientific-news', en: 'Scientific News', pt: 'Notícias Científicas' },
+  { path: '/scientific-search', en: 'Scientific Search', pt: 'Pesquisa Científica' },
   { path: '/industry-partners', en: 'Industry Partners', pt: 'Empresas Parceiras' },
   { path: '/advertising', en: 'Advertising', pt: 'Publicidade' },
   { path: '/contact', en: 'Contact', pt: 'Contato' },

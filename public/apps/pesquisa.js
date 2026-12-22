@@ -1,4 +1,4 @@
-// Search in scientific databases, on the Scientific News page. Everything runs in the visitor's browser.
+// Search in scientific databases, on the Scientific Search page. Everything runs in the visitor's browser.
 (() => {
   const f = document.getElementById('sci-form'), out = document.getElementById('sci-out'); if (!f || f.dataset.on) return; f.dataset.on = '1';
   const pt = document.documentElement.lang.startsWith('pt'), t = (en, p) => (pt ? p : en), loc = pt ? 'pt-BR' : 'en-US', e = encodeURIComponent, own = document.currentScript?.src || '/apps/pesquisa.js';
@@ -85,5 +85,6 @@
     }
     out.append(el('div', 'mt-10', el('h3', 'text-lg font-bold', t('Continue in other databases', 'Continue em outras bases')), el('p', 'mt-2 flex flex-wrap gap-x-6 gap-y-3', ...MORE.map(([n, u]) => link(u(e(['SciELO', 'BDTD', 'BVS / LILACS'].includes(n) ? raw : q)), n)))));
   };
+  const asked = new URLSearchParams(location.search).get('q'); if (asked) { f.elements.sci.value = asked.slice(0, 120); search(); } // links such as ?q=metformina
   f.addEventListener('submit', search); for (const b of document.querySelectorAll('[data-sci]')) b.addEventListener('click', () => { f.elements.sci.value = b.dataset.sci; search(); });
 })();

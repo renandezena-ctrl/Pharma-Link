@@ -43,7 +43,7 @@ export function Segments({ lang }: { lang: Lang }) {
 }
 export function Footer({ lang }: { lang: Lang }) {
   const cols: [string, string, string][][] = [
-    [['/about', 'About Us', 'Quem somos'], ['/platforms', 'Our Platforms', 'Plataformas'], ['/scientific-news', 'Scientific News', 'Notícias Científicas'], ['/statistics', 'Visit Statistics', 'Estatísticas de visitas']],
+    [['/about', 'About Us', 'Quem somos'], ['/platforms', 'Our Platforms', 'Plataformas'], ['/scientific-news', 'Scientific News', 'Notícias Científicas'], ['/scientific-search', 'Scientific Search', 'Pesquisa Científica'], ['/statistics', 'Visit Statistics', 'Estatísticas de visitas']],
     [['/industry-partners', 'Industry Partners', 'Empresas Parceiras'], ['/advertising', 'Advertising', 'Publicidade'], ['/contact', 'Contact', 'Contato']],
     [['/privacy', 'Privacy Policy', 'Política de Privacidade'], ['/terms', 'Terms of Use', 'Termos de Uso']]];
   return (
