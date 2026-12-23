@@ -35,6 +35,10 @@ def grava(arq, cab, linhas, antes=0, folga=.95):
     if len(linhas) < antes * folga: raise ValueError(f'{os.path.basename(arq)}: {len(linhas)} linhas, antes {antes}')
     with open(arq + '.novo', 'w', encoding='utf8', newline='') as o: w = csv.writer(o, lineterminator='\n'); w.writerow(cab); w.writerows(linhas)
     os.replace(arq + '.novo', arq)
+def versao(arq, novo=None):
+    """Which source file the tables came from. It is kept beside them, so that it is lost or restored together with them."""
+    if novo: json.dump(novo, open(arq, 'w', encoding='utf8')); return novo
+    return json.load(open(arq, encoding='utf8')) if os.path.exists(arq) else None
 estado = json.load(open(DIA + 'estado.json', encoding='utf8')) if os.path.exists(DIA + 'estado.json') else {}
 
 # ---------------------------------------------------------------- news
@@ -224,7 +228,7 @@ def dmf():
     est = estado.setdefault('dmf', {}); pag = baixa('https://www.fda.gov/drugs/drug-master-files-dmfs/list-drug-master-files-dmfs')[0].decode('utf8', 'ignore'); tip = baixa('https://www.fda.gov/drugs/drug-master-files-dmfs/types-drug-master-files-dmfs')[0].decode('utf8', 'ignore')
     links = lambda h: ['https://www.fda.gov' + u if u[0] == '/' else u for u in dict.fromkeys(re.findall(r'href="([^"]*/media/\d+/download[^"]*)"', h))]
     vv = le(IFA + 'dmfs.csv'); b = Base(); lista = None; tri = re.search(r'([1-4])(?:st|nd|rd|th)?\s*(?:Q\w*)[\s,of]*(20\d\d)', limpa(pag)); url = (links(pag) or [''])[0]
-    if url and url != est.get('url', 'https://www.fda.gov/media/192069/download?attachment'): para(url, '/tmp/dmf.xlsx'); lista = list(planilha('/tmp/dmf.xlsx'))
+    if url and url != (versao(IFA + 'dmf-versao.json') or 'https://www.fda.gov/media/192069/download?attachment'): para(url, '/tmp/dmf.xlsx'); lista = list(planilha('/tmp/dmf.xlsx'))
     para(links(tip)[0], '/tmp/ref.xlsx'); R = {str(int(m[1])): serie(r[4]) for r in planilha('/tmp/ref.xlsx') if len(r) > 4 and (m := re.fullmatch(r'[A-Z]*\s*(\d+)', r[0]))}
     if len(R) < sum(x['completude'] != '' for x in vv) * .9: raise ValueError(f'lista de referência com {len(R)} DMFs')
     if lista:
@@ -238,11 +242,12 @@ def dmf():
             vv.append(dict(numero=r[0], ifa=T[r[5]], titulo=r[5], empresa=E[r[4]], recebido=serie(r[3]), completude=velho.get(r[0], {}).get('completude', '')))
         n = c.Counter(T[r[5]] for r in q if r[1] == 'I' and r[5] in T)
         for i, x in enumerate(b.ifas): x['dmf_inativos'] = str(max(n[i], int(x['dmf_inativos'])))
-        b.salva(); est['url'] = url; nome = str(lista[0][0]) if lista[0] else ''
+        b.salva(); nome = str(lista[0][0]) if lista[0] else ''
         if m := re.search(r'([1-4])Q(20\d\d)', nome) or tri: est['trimestre'] = f'{m[2]}-{m[1]}'
     for x in vv:
         if x['numero'] in R: x['completude'] = R[x['numero']] or x['completude'] or 'S'
     grava(IFA + 'dmfs.csv', ['numero', 'ifa', 'titulo', 'empresa', 'recebido', 'completude'], [list(x.values()) for x in vv]); est.setdefault('trimestre', '2026-3')
+    if lista: versao(IFA + 'dmf-versao.json', url)
     return HOJE
 def registros():
     b, h = baixa('https://dados.anvisa.gov.br/dados/DADOS_ABERTOS_MEDICAMENTOS.csv'); reg, emp = c.defaultdict(set), c.defaultdict(set); n = 0
@@ -267,7 +272,7 @@ def inpi(arq=None):
     U = 'https://dadosabertos.inpi.gov.br/download/patentes/patentes.zip'
     data = HOJE if arq else dia(abre(U, 'HEAD').headers.get('Last-Modified'))
     if not arq:
-        if data == estado.get('inpi', {}).get('data'): return data
+        if data == versao(PAT + 'inpi-versao.json'): return data
         arq = '/tmp/patentes.zip'; para(U, arq)
     z = zipfile.ZipFile(arq); rd = lambda n: (r for i, r in enumerate(csv.reader(io.TextIOWrapper(z.open(f'PATENTES_{n}.csv'), encoding='utf8', errors='replace', newline=''))) if i and len(r) > 3)
     velho = {x['numero']: x for f in ('inpi-ativos', 'inpi-encerrados') for x in le(PAT + f + '.csv')}; antes = len(velho)
@@ -315,7 +320,7 @@ def inpi(arq=None):
     for f, l in out.items(): l.sort(key=lambda x: (x[1], x[0]), reverse=True); grava(PAT + f + '.csv', cab, l)
     grava(PAT + 'titulares.csv', ['nome', 'pais'], [list(x.values()) for x in tit])
     for k, m in RS.items(): grava(f'{PAT}resumos-{k}.csv', ['numero', 'resumo'], m.items(), 1)
-    return data
+    return versao(PAT + 'inpi-versao.json', data)
 
 FONTES = {'noticias': noticias, 'ob': orange, 'cep': cep, 'dmf': dmf, 'anvisa': registros, 'inpi': inpi}
 if __name__ == '__main__':

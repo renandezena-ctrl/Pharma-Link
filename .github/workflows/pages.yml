@@ -31,7 +31,7 @@ jobs:
           git add content/diario
           git diff --cached --quiet || git $ROBO commit -qm "Atualização diária"
           for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && break; sleep 5; done
-          shopt -s nullglob; cp --parents public/apps/ifa/*.csv public/apps/ifa/*.json public/apps/patentes/*.csv /tmp/dados
+          cp --parents $(ls public/apps/{ifa,patentes}/*.{csv,json} 2>/dev/null) /tmp/dados
           cd /tmp/dados && git init -q -b dados && git add -A && git $ROBO commit -qm "Dados das ferramentas" && git push -qf "$REPO" dados
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
