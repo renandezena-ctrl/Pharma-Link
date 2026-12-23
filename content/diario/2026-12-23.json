@@ -8,5 +8,38 @@
 "d": "No caso dos medicamentos industrializados, pacientes devem estar atentos aos lotes",
 "u": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-tres-medicamentos-e-veda-comercializacao-de-formulas-manipuladas",
 "p": "2026-12-23"
+},
+{
+"id": "pmid:43219665",
+"s": "PubMed",
+"c": "technology",
+"t": "Cubosomes as programmable lipid nanocarriers: A curvature-channel-corona-compliance (C4) framework for structure-guided drug delivery and translational development",
+"l": "en",
+"by": "Jameel MS, Wahab HA, Ahmad W et al.",
+"j": "Asian J Pharm Sci",
+"u": "https://doi.org/10.1016/j.ajps.2026.101225",
+"p": "2026-12-21"
+},
+{
+"id": "pmid:43216620",
+"s": "PubMed",
+"c": "technology",
+"t": "Lipid-based nanocarrier-enabled combination nanotherapy for glioblastoma: targeting therapeutic resistance and advancing precision medicine",
+"l": "en",
+"by": "Shadab A, Haider MF, Abohassan M",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127811",
+"p": "2026-12-19"
+},
+{
+"id": "pmid:43214848",
+"s": "PubMed",
+"c": "technology",
+"t": "Chessboard microneedles mediate nitric oxide delivery and cuproptosis induction to promote wound healing in drug-resistant bacterial infections",
+"l": "en",
+"by": "Li T, Fang S, Gou Y et al.",
+"j": "Asian J Pharm Sci",
+"u": "https://doi.org/10.1016/j.ajps.2026.101228",
+"p": "2026-12-19"
 }
 ]
