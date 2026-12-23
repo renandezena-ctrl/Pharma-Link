@@ -6,6 +6,21 @@ O endereço é https://renandezena-ctrl.github.io/Pharma-Link/. Cada mudança no
 
 Em **Settings > Pages**, escolha **Deploy from a branch**, ramo **gh-pages**, pasta **/ (root)**, e salve.
 
+## Atualização diária
+
+Às 6h23 e às 18h23 (Brasília) o GitHub roda `scripts/atualizar.py` e refaz o site. O horário pode atrasar alguns minutos.
+
+| Parte | Fonte | Quando muda |
+|---|---|---|
+| Notícias e publicações do Radar | ANVISA, FDA, EMA, ICH, INPI e PubMed | todos os dias |
+| Avalia Patentes | Orange Book e dados abertos do INPI | quando sai arquivo novo |
+| Prospecta IFA | CEPs do EDQM e registros da ANVISA | todos os dias |
+| Prospecta IFA | lista de DMFs da FDA | a cada trimestre |
+
+As notícias ficam em `content/diario/AAAA-MM-DD.json` e não são apagadas. Os dados das ferramentas ficam no ramo `dados`. Se uma fonte não responde ou devolve um arquivo estranho, o site mantém os últimos dados bons; veja `ok` e `conferido` em `content/diario/estado.json`. A avaliação de impacto dos itens do Radar (`content/radar.json`) continua manual.
+
+Para atualizar na hora: aba **Actions**, **GitHub Pages**, **Run workflow**.
+
 ## O que muda em relação à versão completa
 
 O GitHub Pages só entrega arquivos prontos. Funcionam as páginas, as três ferramentas, as buscas ao vivo e os downloads. **Não funcionam** o contador próprio do site e a administração, que precisam do servidor e do banco descritos em [PUBLICACAO.md](PUBLICACAO.md).

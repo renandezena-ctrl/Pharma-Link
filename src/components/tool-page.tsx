@@ -2,6 +2,7 @@ import Script from 'next/script';
 import '@fontsource-variable/red-hat-text';
 import '@fontsource-variable/red-hat-display';
 import { getCampaigns, safeUrl } from '@/lib/content';
+import { comDatas, getEstado } from '@/lib/diario';
 import { href, L, type Lang } from '@/lib/i18n';
 import { PLATFORMS } from '@/lib/platforms';
 import { meta, siteUrl } from '@/lib/seo';
@@ -27,7 +28,8 @@ export default async function ToolPage({ id, lang, html, data }: { id: Id; lang:
     {ad && <div className="pl-ad" role="complementary" aria-label={t('Advertising', 'Publicidade')}><div className="pl-in"><span className="pl-tag">{t('Advertising', 'Publicidade')}</span>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       {img && <img src={img} alt="" />}<span><b>{t(ad.title_en, ad.title_pt)}</b> {t(ad.text_en, ad.text_pt)} <small>{ad.advertiser}</small></span>{link && <a href={link} rel="sponsored noopener" target="_blank">{t('Visit advertiser', 'Conhecer o anunciante')}</a>}</div></div>}
-    <div lang="pt-BR" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: html }} />
+    <div lang="pt-BR" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: comDatas(html, 'pt') }} />
+    <script type="application/json" id="estado" dangerouslySetInnerHTML={{ __html: JSON.stringify(getEstado()).replace(/</g, '\\u003c') }} />
     {data && <script type="application/json" id="db" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, '\\u003c') }} />}
     <div className="pl-foot"><div className="pl-in"><span>PHARMA LINK</span><div className="pl-links"><a href={href(lang, '/')}>{t('Home', 'Início')}</a><a href={href(lang, '/platforms')}>{t('Our Platforms', 'Plataformas')}</a><a href={href(lang, '/advertising')}>{t('Advertising', 'Publicidade')}</a><a href={href(lang, '/privacy')}>{t('Privacy Policy', 'Privacidade')}</a><a href={href(lang, '/terms')}>{t('Terms of Use', 'Termos de Uso')}</a></div></div></div>
     <Track module={id} />

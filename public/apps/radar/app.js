@@ -92,6 +92,11 @@ $("rest").hidden=!Object.keys(L.up).length&&!L.del.length;
 $("rest").addEventListener("click",()=>{L={up:{},del:[]};sel=null;save()});
 $("csv").addEventListener("click",async()=>{const c=v=>{let s=String(v??"");if(/^[=+\-@\t\r]/.test(s))s="'"+s;return `"${s.replace(/"/g,'""')}"`},r=[["Título","Jurisdição","Tema","Horizonte","Impacto","Status","Próximo marco","Resumo","Ação","Responsável","Fonte","Conferido em"],...filt().map(x=>[x.t,x.a,x.m,HZ[x.h],x.i,x.s,x.d,x.r,x.c,x.o,x.u,x.v])];(await window.PharmaLink.use("downloads")).save({filename:"radar-regulatorio.csv",data:"\ufeff"+r.map(l=>l.map(c).join(";")).join("\r\n")})});
 const ro=new ResizeObserver(radar);ro.observe($("radar"));
+/* Publications collected every day, still without an impact rating. */
+{const RC=D.recentes||[],SR=[...new Set(RC.map(x=>x.s))];let src="",lim=10;
+const rc=()=>{const l=RC.filter(x=>!src||x.s===src);$("rc_f").innerHTML=RC.length?["",...SR].map(s=>`<button data-s="${esc(s)}" aria-pressed="${s===src}"${s===src?' class="pri"':""}>${s?esc(s):"Todas"}</button>`).join(""):"";
+ $("rc").innerHTML=l.length?l.slice(0,lim).map(x=>`<article class="rc"><p class="note">${esc(x.s)} · ${fmt(x.p)}</p><div><h3><a href="${esc(x.u)}" target="_blank" rel="noopener"${x.l==="en"?' lang="en"':""}>${esc(x.t)}</a></h3>${x.d?`<p${x.l==="en"?' lang="en"':""}>${esc(x.d)}</p>`:""}</div></article>`).join(""):`<div class="empty">Nenhuma publicação recente.</div>`;$("rc_m").hidden=l.length<=lim};
+$("rc_f").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(b){src=b.dataset.s;lim=10;rc()}});$("rc_m").addEventListener("click",()=>{lim+=20;rc()});rc()}
 all();
 $("mode").textContent="Suas edições ficam só neste navegador";
 }

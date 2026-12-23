@@ -37,4 +37,6 @@ O site abre em http://localhost:3000. Sem o banco configurado, as páginas e as 
 - `src/app/api`: contador, formulários e administração
 - `src/lib/taxonomy.ts`: temas de notícias, segmentos e formatos de publicidade
 - `src/lib/sources.ts`: fontes de importação de notícias. Hoje há o PubMed; para somar outra, acrescente uma função que devolva os mesmos campos
+- `scripts/atualizar.py`: robô que procura notícias e dados novos duas vezes por dia, sem IA
+- `content/diario`: um arquivo por dia com as notícias, mais `estado.json` com a data de cada fonte
 - `supabase/migrations`: banco de dados e conteúdo inicial

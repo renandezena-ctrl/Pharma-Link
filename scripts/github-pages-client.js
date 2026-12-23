@@ -55,11 +55,13 @@
     const e = f.elements;
     if (e.company_name) advertise(f);
     else if (e.topic) {
-      const g = f.nextElementSibling, cards = [...g.children], none = document.createElement('p');
+      const cards = [...document.querySelectorAll('[data-nota], [data-resumos] + div > *')], days = [...document.querySelectorAll('[data-dia]')], own = document.querySelector('[data-resumos]'), g = f, none = document.createElement('p');
       none.className = 'lead'; none.hidden = true; none.setAttribute('role', 'status'); none.textContent = t('Nothing published on this yet.', 'Ainda não há publicações sobre isto.'); g.after(none);
       const run = (x) => {
         x?.preventDefault(); let n = 0; const q = e.q.value.trim().toLowerCase(), topic = e.topic.value && e.topic.selectedOptions[0].text;
         for (const c of cards) { const ok = (!topic || [...c.querySelectorAll('.tag')].some((k) => k.textContent === topic)) && c.textContent.toLowerCase().includes(q); c.style.display = ok ? '' : 'none'; n += ok; }
+        for (const d of days) d.hidden = ![...d.querySelectorAll('[data-nota]')].some((c) => c.style.display !== 'none');
+        if (own) own.hidden = ![...own.nextElementSibling.children].some((c) => c.style.display !== 'none');
         none.hidden = n > 0;
       };
       const u = new URLSearchParams(location.search); if (u.get('topic')) e.topic.value = u.get('topic'); if (u.get('q')) e.q.value = u.get('q');
