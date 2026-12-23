@@ -1,0 +1,99 @@
+[
+{
+"id": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-atualiza-agenda-regulatoria-e-inclui-23-novos-temas-para-2027",
+"s": "ANVISA",
+"c": "regulatory",
+"t": "Anvisa atualiza Agenda Regulatória e inclui 23 novos temas para 2027",
+"l": "pt",
+"d": "Novos temas incluem reavaliação de agrotóxicos, prebióticos e requisitos sanitários para estabelecimento de educação infantil",
+"u": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-atualiza-agenda-regulatoria-e-inclui-23-novos-temas-para-2027",
+"p": "2026-12-18"
+},
+{
+"id": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-autoriza-estudo-de-fase-3-do-elevidys-para-distrofia-muscular-de-duchenne",
+"s": "ANVISA",
+"c": "regulatory",
+"t": "Anvisa autoriza estudo de fase 3 do Elevidys para distrofia muscular de Duchenne",
+"l": "pt",
+"d": "Empresa poderá recrutar até 10 pacientes no Brasil. Medicamento segue sem registro no país",
+"u": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-autoriza-estudo-de-fase-3-do-elevidys-para-distrofia-muscular-de-duchenne",
+"p": "2026-12-18"
+},
+{
+"id": "pmid:43211996",
+"s": "PubMed",
+"c": "quality-control",
+"t": "SynPD - A General Stability Assessment Concept for Predictive Accelerated and Long-term Stability Modeling",
+"l": "en",
+"by": "Balthes E, Bungert M, Langguth P et al.",
+"j": "Eur J Pharm Sci",
+"u": "https://doi.org/10.1016/j.ejps.2026.107749",
+"p": "2026-12-18"
+},
+{
+"id": "pmid:43211995",
+"s": "PubMed",
+"c": "innovation",
+"t": "Combined high-throughput screening and machine learning framework for predicting solubility enhancement in binary and ternary amorphous solid dispersions",
+"l": "en",
+"by": "Hu X, Xiong P, Wang Y et al.",
+"j": "Eur J Pharm Sci",
+"u": "https://doi.org/10.1016/j.ejps.2026.107754",
+"p": "2026-12-18"
+},
+{
+"id": "pmid:43211839",
+"s": "PubMed",
+"c": "development",
+"t": "Characterizations of relevant shaking conditions and formulation factors by mapping ISTA method to an orbital shaker plate",
+"l": "en",
+"by": "Ma J, He S, Connelly K et al.",
+"j": "J Pharm Sci",
+"u": "https://doi.org/10.1016/j.xphs.2026.104663",
+"p": "2026-12-18"
+},
+{
+"id": "pmid:43211837",
+"s": "PubMed",
+"c": "excipients",
+"t": "From formulation success to clinical disappointment: Lessons from cyclodextrin-enabled topical drug delivery to the retina",
+"l": "en",
+"by": "Loftsson T, Stefánsson E, Jansook P",
+"j": "J Pharm Sci",
+"u": "https://doi.org/10.1016/j.xphs.2026.104664",
+"p": "2026-12-18"
+},
+{
+"id": "pmid:43211694",
+"s": "PubMed",
+"c": "technology",
+"t": "Localized rolipram delivery using PgP nanoparticles improves functional recovery following moderate traumatic brain injury in rats",
+"l": "en",
+"by": "Jones CE, Elliott B, Liao Z et al.",
+"j": "Eur J Pharm Biopharm",
+"u": "https://doi.org/10.1016/j.ejpb.2026.115326",
+"p": "2026-12-18"
+},
+{
+"id": "pmid:43210711",
+"s": "PubMed",
+"c": "technology",
+"t": "Tadalafil-Loaded Liposomes for Localized Glans Delivery: Insights from Ex Vivo Bull Glans Tissue and a Foreskin-Derived 3D Epithelial Model",
+"l": "en",
+"by": "Magnano GC, Andreana I, Arpicco S et al.",
+"j": "Mol Pharm",
+"u": "https://doi.org/10.1021/acs.molpharmaceut.6c01064",
+"p": "2026-12-18"
+},
+{
+"id": "pmid:43210707",
+"s": "PubMed",
+"c": "technology",
+"t": "Selenium-Containing Luteolin-Loaded Nanoparticles for the Treatment of Cerebral Ischemia-Reperfusion Injury by Attenuating Oxidative Stress",
+"l": "en",
+"by": "Guo N, Gou J, Sun F et al.",
+"j": "Mol Pharm",
+"u": "https://doi.org/10.1021/acs.molpharmaceut.6c00959",
+"p": "2026-12-18"
+}
+]

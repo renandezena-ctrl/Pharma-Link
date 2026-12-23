@@ -1,0 +1,101 @@
+[
+{
+"id": "pmid:43216758",
+"s": "PubMed",
+"c": "technology",
+"t": "Workshop report on advancing the 3Rs in inhalation toxicology",
+"l": "en",
+"by": "Blank F, Constant S, Ehrhardt C et al.",
+"j": "Regul Toxicol Pharmacol",
+"u": "https://doi.org/10.1016/j.yrtph.2026.106320",
+"p": "2026-12-19"
+},
+{
+"id": "pmid:43216698",
+"s": "PubMed",
+"c": "quality-control",
+"t": "Pushing the boundaries of solid form enablement beyond the conventional pharmacokinetics regime: Coamorphization with curcumin improves metabolic stability and drug disposition of tamoxifen",
+"l": "en",
+"by": "Sidhartha NN, Dikundwar AG",
+"j": "Eur J Pharm Biopharm",
+"u": "https://doi.org/10.1016/j.ejpb.2026.115328",
+"p": "2026-12-19"
+},
+{
+"id": "pmid:43216697",
+"s": "PubMed",
+"c": "excipients",
+"t": "Gel point sensitivity of poloxamer 407 and 338 hydrogels depends on polymer hydration modulated by lyo- and hydrotropic effects of the formulation matrix",
+"l": "en",
+"by": "Lang J, Fischer F, Schneider C et al.",
+"j": "Eur J Pharm Biopharm",
+"u": "https://doi.org/10.1016/j.ejpb.2026.115329",
+"p": "2026-12-19"
+},
+{
+"id": "pmid:43216696",
+"s": "PubMed",
+"c": "development",
+"t": "Integrating pharmacodynamic endpoints into DoE-based optimization of berberine-loaded SMEDDS soft capsules with enhanced hypoglycemic efficacy",
+"l": "en",
+"by": "Pham EC, Van LV, Hong Do TT et al.",
+"j": "Eur J Pharm Biopharm",
+"u": "https://doi.org/10.1016/j.ejpb.2026.115327",
+"p": "2026-12-19"
+},
+{
+"id": "pmid:43216623",
+"s": "PubMed",
+"c": "technology",
+"t": "Chitosan-based nanocomposite films for wound healing: integrating metal/metal oxide nanoparticles, capping agents, and drug delivery",
+"l": "en",
+"by": "Sharma G, Piyush, Sheokand B et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127813",
+"p": "2026-12-19"
+},
+{
+"id": "pmid:43216622",
+"s": "PubMed",
+"c": "excipients",
+"t": "Effect of freezing method on the stability of freeze-dried mRNA-lipid nanoparticle formulations: A comparative evaluation of sucrose and mannitol as excipients",
+"l": "en",
+"by": "Gao Y, Sun YM, Gao H et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127814",
+"p": "2026-12-19"
+},
+{
+"id": "pmid:43216621",
+"s": "PubMed",
+"c": "technology",
+"t": "Chitosan-based nanocarriers for colorectal cancer therapy: formulation design, biological barriers and translational challenges",
+"l": "en",
+"by": "Mishra G, Sanyal T, Leharwani M et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127812",
+"p": "2026-12-19"
+},
+{
+"id": "pmid:43214873",
+"s": "PubMed",
+"c": "innovation",
+"t": "Artificial intelligence-driven de novo peptide drug design: Architectures, pipelines, and translational challenges",
+"l": "en",
+"by": "Wang Z, Sun L, Li Y et al.",
+"j": "J Pharm Anal",
+"u": "https://doi.org/10.1016/j.jpha.2026.101754",
+"p": "2026-12-19"
+},
+{
+"id": "pmid:43214691",
+"s": "PubMed",
+"c": "development",
+"t": "Integrative pharmacokinetic profiling and single-cell transcriptomics unveil triptolide-celastrol combination as the key toxic driver in Tripterygium Glycosides Tablets-induced hepatic injury",
+"l": "en",
+"by": "Shen J, Zhang Y, Wang X et al.",
+"j": "J Pharm Anal",
+"u": "https://doi.org/10.1016/j.jpha.2026.101758",
+"p": "2026-12-19"
+}
+]

@@ -1,0 +1,35 @@
+[
+{
+"id": "pmid:43154291",
+"s": "PubMed",
+"c": "manufacturing",
+"t": "Rational development of solid dispersions with hot-melt extrusion using physical characterization, theoretical models, and process simulation",
+"l": "en",
+"by": "Ognen J, Taj P, Lidija SP et al.",
+"j": "Eur J Pharm Biopharm",
+"u": "https://doi.org/10.1016/j.ejpb.2026.115318",
+"p": "2026-12-08"
+},
+{
+"id": "pmid:43154290",
+"s": "PubMed",
+"c": "solid-state",
+"t": "Mechanochemical crystal engineering of praziquantel multicomponent systems: linking solid-state structure to physicochemical properties",
+"l": "en",
+"by": "Gołdyn M, André V, Komasa A et al.",
+"j": "Eur J Pharm Biopharm",
+"u": "https://doi.org/10.1016/j.ejpb.2026.115319",
+"p": "2026-12-08"
+},
+{
+"id": "pmid:43154238",
+"s": "PubMed",
+"c": "technology",
+"t": "Beyond the skin: A critical appraisal of nanoparticle- and microneedle-enabled strategies for skin-to-brain drug delivery",
+"l": "en",
+"by": "Ilić T, Vučen S, Pantelić I et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127749",
+"p": "2026-12-08"
+}
+]

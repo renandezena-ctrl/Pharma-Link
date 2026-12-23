@@ -1,0 +1,140 @@
+[
+{
+"id": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/migracao-de-peticoes-de-registro-e-alteracao-de-registro-de-medicamentos-clone-ocorrera-em-4-1",
+"s": "ANVISA",
+"c": "regulatory",
+"t": "Migração de petições de registro e alteração de registro de medicamentos clone ocorrerá em 4 /1",
+"l": "pt",
+"d": "Mudança para o sistema Solicita marca a penúltima etapa da transição e cria novos códigos de assunto",
+"u": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/migracao-de-peticoes-de-registro-e-alteracao-de-registro-de-medicamentos-clone-ocorrera-em-4-1",
+"p": "2026-12-10"
+},
+{
+"id": "https://www.ema.europa.eu/en/documents/scientific-guideline/concept-paper-development-guideline-non-clinical-clinical-evaluation-vaccines-against-orthopoxviruses_en.pdf",
+"s": "EMA",
+"c": "regulatory",
+"t": "Concept paper on the development of a guideline on non clinical and clinical evaluation of vaccines against Orthopoxviruses",
+"l": "en",
+"u": "https://www.ema.europa.eu/en/documents/scientific-guideline/concept-paper-development-guideline-non-clinical-clinical-evaluation-vaccines-against-orthopoxviruses_en.pdf",
+"p": "2026-12-10"
+},
+{
+"id": "https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-principles-regulatory-acceptance-new-approach-methodologies-nams-3rs-replacement-reduction-refinement-testing-approaches-revision-1_en.pdf",
+"s": "EMA",
+"c": "regulatory",
+"t": "Draft guideline on the principles of regulatory acceptance of New Approach Methodologies (NAMs) and 3Rs (Replacement, Reduction, Refinement) testing approaches - Revision 1",
+"l": "en",
+"u": "https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-principles-regulatory-acceptance-new-approach-methodologies-nams-3rs-replacement-reduction-refinement-testing-approaches-revision-1_en.pdf",
+"p": "2026-12-10"
+},
+{
+"id": "pmid:43166800",
+"s": "PubMed",
+"c": "manufacturing",
+"t": "From batch to bespoke: Regulatory challenges and policy needs for 3D printed pharmaceuticals in Europe",
+"l": "en",
+"by": "Spök A, Kottlan A",
+"j": "Eur J Pharm Sci",
+"u": "https://doi.org/10.1016/j.ejps.2026.107742",
+"p": "2026-12-10"
+},
+{
+"id": "pmid:43166799",
+"s": "PubMed",
+"c": "technology",
+"t": "The 9th International Symposium on Phospholipids in Pharmaceutical Research - From membrane biophysics to functional and predictive lipid systems",
+"l": "en",
+"by": "Drescher S",
+"j": "Eur J Pharm Sci",
+"u": "https://doi.org/10.1016/j.ejps.2026.107743",
+"p": "2026-12-10"
+},
+{
+"id": "pmid:43166796",
+"s": "PubMed",
+"c": "development",
+"t": "Formulation-based mitigation of N-nitroso vonoprazan formation during storage in vonoprazan tablets",
+"l": "en",
+"by": "Demir F, Ertürk Toker S",
+"j": "J Pharm Sci",
+"u": "https://doi.org/10.1016/j.xphs.2026.104645",
+"p": "2026-12-10"
+},
+{
+"id": "pmid:43166689",
+"s": "PubMed",
+"c": "manufacturing",
+"t": "A systematic electronic tongue workflow for taste assessment of pediatric drug formulations: From sensor selection to 3D printed printlet evaluation",
+"l": "en",
+"by": "Pansare SJ, Iqubal MK, Shaikh R et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127765",
+"p": "2026-12-10"
+},
+{
+"id": "pmid:43166687",
+"s": "PubMed",
+"c": "technology",
+"t": "Advancing pulmonary antibiotic delivery: antibacterial, antibiofilm, and cytotoxic evaluation of inhalable liposomal ceftriaxone dry powder",
+"l": "en",
+"by": "Panthi VK, Fairfull-Smith KE, Suraweera RK et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127770",
+"p": "2026-12-10"
+},
+{
+"id": "pmid:43166004",
+"s": "PubMed",
+"c": "technology",
+"t": "Physicochemical characterization of lipid nanoparticles and their freezing-induced changes",
+"l": "en",
+"by": "Huber MJ, Fumagalli F, Klüpfel J et al.",
+"j": "J Pharm Biomed Anal",
+"u": "https://doi.org/10.1016/j.jpba.2026.117816",
+"p": "2026-12-10"
+},
+{
+"id": "pmid:43166003",
+"s": "PubMed",
+"c": "analytical",
+"t": "Bioflavonoids based extraction of montelukast from biological matrices prior to HPLC-MS/MS; A modified dispersive micro solid phase extraction method",
+"l": "en",
+"by": "Mohammadmehri S, Farajzadeh MA, Khoubnasabjafari M et al.",
+"j": "J Pharm Biomed Anal",
+"u": "https://doi.org/10.1016/j.jpba.2026.117817",
+"p": "2026-12-10"
+},
+{
+"id": "pmid:43165764",
+"s": "PubMed",
+"c": "manufacturing",
+"t": "Structured Decision Framework for Selecting Drug Substance Physical Forms in Pharmaceutical Manufacturing of Parenteral Solution Products",
+"l": "en",
+"by": "Garg A, Guinn E",
+"j": "Mol Pharm",
+"u": "https://doi.org/10.1021/acs.molpharmaceut.6c01075",
+"p": "2026-12-10"
+},
+{
+"id": "pmid:43163625",
+"s": "PubMed",
+"c": "development",
+"t": "Bovine milk-derived exosomes mediate oral IL-23p19 siRNA delivery and attenuate murine colitis via restoring intestinal barrier integrity",
+"l": "en",
+"by": "Sun J, Cheng Q, Tang X et al.",
+"j": "Int J Pharm X",
+"u": "https://doi.org/10.1016/j.ijpx.2026.100724",
+"p": "2026-12-10"
+},
+{
+"id": "pmid:43162829",
+"s": "PubMed",
+"c": "development",
+"t": "Dasatinib-loaded polymeric nanocapsules for enhanced oral bioavailability and chronic myeloid leukemia therapy",
+"l": "en",
+"by": "Keerikkadu M, Shetty A, Ramanarayana Bhat A et al.",
+"j": "Int J Pharm X",
+"u": "https://doi.org/10.1016/j.ijpx.2026.100726",
+"p": "2026-12-10"
+}
+]

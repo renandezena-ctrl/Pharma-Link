@@ -1,0 +1,134 @@
+[
+{
+"id": "pmid:43160779",
+"s": "PubMed",
+"c": "analytical",
+"t": "Pharmacokinetic Profile of Artemetin in Mouse Blood and Its Quantification by UPLC-MS/MS",
+"l": "en",
+"by": "Zhang Y, Yang J, Yan Y et al.",
+"j": "Biomed Chromatogr",
+"u": "https://doi.org/10.1002/bmc.70688",
+"p": "2026-12-09"
+},
+{
+"id": "pmid:43160604",
+"s": "PubMed",
+"c": "manufacturing",
+"t": "(What's stopping) drug product continuous manufacturing of biologics",
+"l": "en",
+"by": "Ziarati S, Wahlgren M, Millqvist Fureby A et al.",
+"j": "J Pharm Sci",
+"u": "https://doi.org/10.1016/j.xphs.2026.104644",
+"p": "2026-12-09"
+},
+{
+"id": "pmid:43160603",
+"s": "PubMed",
+"c": "technology",
+"t": "Evaluation of anticancer activity of P1 compound containing thiadiazole@clopidogrel and paclitaxel against TNBC via gallic acid linker MIL-100 drug delivery system",
+"l": "en",
+"by": "Pirincci Tok Y, Özsoy M, Karakuş S et al.",
+"j": "J Pharm Sci",
+"u": "https://doi.org/10.1016/j.xphs.2026.104643",
+"p": "2026-12-09"
+},
+{
+"id": "pmid:43160396",
+"s": "PubMed",
+"c": "innovation",
+"t": "Machine learning-informed design of a cerium nanozyme-loaded nanoplatform for mitophagy restoration in burn-induced myocardial injury",
+"l": "en",
+"by": "Zhang Z, He S, Li H et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127768",
+"p": "2026-12-09"
+},
+{
+"id": "pmid:43160395",
+"s": "PubMed",
+"c": "innovation",
+"t": "Experimental and machine learning based study of critical process parameters and material attributes in low-dose drum powder filling",
+"l": "en",
+"by": "Mehta T, Mortazavian J, Najafian S et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127766",
+"p": "2026-12-09"
+},
+{
+"id": "pmid:43160394",
+"s": "PubMed",
+"c": "technology",
+"t": "Gellan gum-silica hybrid nanoparticles as dynamic covalent crosslinking nodes for mechanically robust and self-healing polysaccharide hydrogels with pH-responsive drug release",
+"l": "en",
+"by": "Soleimani P, Rahmatpour A",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127769",
+"p": "2026-12-09"
+},
+{
+"id": "pmid:43160324",
+"s": "PubMed",
+"c": "solid-state",
+"t": "3D Printed Paediatric Oral Fast-Dissolving Films Loaded with Indomethacin-Nicotinamide Cocrystals: Design, Optimisation, and Stability Evaluation",
+"l": "en",
+"by": "Emam MF, Junnila A, Hassinen T et al.",
+"j": "Eur J Pharm Sci",
+"u": "https://doi.org/10.1016/j.ejps.2026.107741",
+"p": "2026-12-09"
+},
+{
+"id": "pmid:43159514",
+"s": "PubMed",
+"c": "technology",
+"t": "Pulmonary Delivery of Nitric Oxide-Releasing Gelatin Nanoparticles for the Treatment of Respiratory Infections",
+"l": "en",
+"by": "Myles EC, Hamilton J, Walker IK et al.",
+"j": "Mol Pharm",
+"u": "https://doi.org/10.1021/acs.molpharmaceut.6c00450",
+"p": "2026-12-09"
+},
+{
+"id": "pmid:43158014",
+"s": "PubMed",
+"c": "quality-control",
+"t": "Reprofiling Tetracycline Hydrochloride to Promote the Healing of Recurrent Aphthous Ulcers: Mucoadhesive Buccal Film Formulation, Characterization, Stability Study and Clinical Evaluation",
+"l": "en",
+"by": "Abu-Elhamd BI, Mamdouh MA, I Makhlouf A et al.",
+"j": "Mol Pharm",
+"u": "https://doi.org/10.1021/acs.molpharmaceut.6c00957",
+"p": "2026-12-09"
+},
+{
+"id": "pmid:43157992",
+"s": "PubMed",
+"c": "solid-state",
+"t": "Relationship between Drug Chemical Structure and Release Performance of Amorphous Solid Dispersions",
+"l": "en",
+"by": "Deac A, Qi Q, Cousineau ML et al.",
+"j": "Mol Pharm",
+"u": "https://doi.org/10.1021/acs.molpharmaceut.6c01449",
+"p": "2026-12-09"
+},
+{
+"id": "pmid:43161550",
+"s": "PubMed",
+"c": "development",
+"t": "A Novel Workflow Integrating Whole-body PET Microdosing Data and Therapeutic-dose Pharmacokinetics Across Species to Support First-in-Human Dose Selection",
+"l": "en",
+"by": "Nguyen BT, Barrail-Tran A, Ursino M et al.",
+"j": "Pharm Res",
+"u": "https://doi.org/10.1007/s11095-026-04250-w",
+"p": "2026-12-09"
+},
+{
+"id": "pmid:43161523",
+"s": "PubMed",
+"c": "development",
+"t": "Fused Filament Fabrication of HPMCAS-based Prednisolone Tablets with Composition-tunable, pH-dependent Drug Release",
+"l": "en",
+"by": "Yilmaz A, Mutlu Agardan NB, Takka S",
+"j": "AAPS PharmSciTech",
+"u": "https://doi.org/10.1208/s12249-026-03606-0",
+"p": "2026-12-09"
+}
+]

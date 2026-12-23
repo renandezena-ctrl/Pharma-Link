@@ -1,0 +1,162 @@
+[
+{
+"id": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-promove-dialogo-com-o-setor-regulado-sobre-a-participacao-brasileira-no-ich",
+"s": "ANVISA",
+"c": "regulatory",
+"t": "Anvisa promove diálogo com o setor regulado sobre a participação brasileira no ICH",
+"l": "pt",
+"d": "Evento virtual apresentará os principais resultados da reunião do ICH realizada em Praga, os avanços na harmonização regulatória internacional e as perspectivas de atuação da Agência em 2027",
+"u": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-promove-dialogo-com-o-setor-regulado-sobre-a-participacao-brasileira-no-ich",
+"p": "2026-12-14"
+},
+{
+"id": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/seminario-cadifa-2026-destaca-avancos-e-desafios-na-regulacao-de-ifas",
+"s": "ANVISA",
+"c": "regulatory",
+"t": "Seminário CADIFA 2026 destaca avanços e desafios na regulação de IFAs",
+"l": "pt",
+"d": "Evento promoveu a disseminação de orientações regulatórias e ampliou o espaço para discussões técnico-científicas entre a Anvisa e o setor regulado",
+"u": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/seminario-cadifa-2026-destaca-avancos-e-desafios-na-regulacao-de-ifas",
+"p": "2026-12-14"
+},
+{
+"id": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-autoriza-ampliacao-de-uso-de-medicamentos-para-pacientes-pediatricos",
+"s": "ANVISA",
+"c": "regulatory",
+"t": "Anvisa autoriza ampliação de uso de medicamentos para pacientes pediátricos",
+"l": "pt",
+"d": "Agência também aprovou ampliação de uso de produto para o tratamento de mieloma múltiplo",
+"u": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-autoriza-ampliacao-de-uso-de-medicamentos-para-pacientes-pediatricos",
+"p": "2026-12-14"
+},
+{
+"id": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-novo-medicamento-para-hemofilia-a",
+"s": "ANVISA",
+"c": "regulatory",
+"t": "Anvisa aprova novo medicamento para hemofilia A",
+"l": "pt",
+"d": "Produto é destinado a pacientes de todas as faixas etárias e oferece esquema flexível de aplicação subcutânea",
+"u": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-novo-medicamento-para-hemofilia-a",
+"p": "2026-12-14"
+},
+{
+"id": "https://www.ema.europa.eu/en/news/electronic-product-information-epi-goes-live-submissions-start-vaccines",
+"s": "EMA",
+"c": "regulatory",
+"t": "Electronic product information (ePI) goes live: submissions start with vaccines",
+"l": "en",
+"d": "EMA, the Heads of Medicines Agencies (HMA) and the European Commission (EC) jointly announce the opening of voluntary submissions of electronic product information (ePI) for…, ePI will bring many public health benefits…",
+"u": "https://www.ema.europa.eu/en/news/electronic-product-information-epi-goes-live-submissions-start-vaccines",
+"p": "2026-12-14"
+},
+{
+"id": "pmid:43186948",
+"s": "PubMed",
+"c": "manufacturing",
+"t": "Bilayer Dissolving microneedles derived from mSLA 3D-Printed Masters: Spatial payload confinement and enhanced intradermal melatonin deposition",
+"l": "en",
+"by": "Julian VR, Magi MS, Romero MR et al.",
+"j": "Eur J Pharm Biopharm",
+"u": "https://doi.org/10.1016/j.ejpb.2026.115323",
+"p": "2026-12-14"
+},
+{
+"id": "pmid:43186781",
+"s": "PubMed",
+"c": "solid-state",
+"t": "Feed solvent modulates the dispersibility-enhancing effects of leucine in spray-dried amorphous solid dispersions of vonoprazan fumarate for inhalation",
+"l": "en",
+"by": "Dechayont B, Xia G, Kagawa S et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127785",
+"p": "2026-12-14"
+},
+{
+"id": "pmid:43184669",
+"s": "PubMed",
+"c": "technology",
+"t": "Redox-Responsive Lipid Nanoparticles Loaded with AXL siRNA for the Targeted Therapy of Colorectal Cancer",
+"l": "en",
+"by": "Liu J, Wang H, Zhang Z et al.",
+"j": "Mol Pharm",
+"u": "https://doi.org/10.1021/acs.molpharmaceut.6c01062",
+"p": "2026-12-14"
+},
+{
+"id": "pmid:43182574",
+"s": "PubMed",
+"c": "quality-control",
+"t": "Sculponeatin A promotes SMURF1-mediated KLF5 degradation and disrupts KLF5/c-Myc co-liquid-liquid phase separation to inhibit aerobic glycolysis in gastric cancer",
+"l": "en",
+"by": "Si Y, Wu H, Zhang L et al.",
+"j": "J Pharm Anal",
+"u": "https://doi.org/10.1016/j.jpha.2026.101696",
+"p": "2026-12-14"
+},
+{
+"id": "pmid:43182460",
+"s": "PubMed",
+"c": "technology",
+"t": "Smart microneedles in diabetes: Bridging stimuli-responsiveness and nanotechnology for precision transdermal therapy",
+"l": "en",
+"by": "Mittal K, Panda A, Rajinikanth PS et al.",
+"j": "Asian J Pharm Sci",
+"u": "https://doi.org/10.1016/j.ajps.2026.101224",
+"p": "2026-12-14"
+},
+{
+"id": "pmid:43182430",
+"s": "PubMed",
+"c": "manufacturing",
+"t": "Enhancing the osteogenic and therapeutic potential of 3D-printed scaffolds using strontium-doped hydroxyapatite/PCL biomaterials with integrated raloxifene",
+"l": "en",
+"by": "Guidone A, Soriente A, Coppola P et al.",
+"j": "Int J Pharm X",
+"u": "https://doi.org/10.1016/j.ijpx.2026.100728",
+"p": "2026-12-14"
+},
+{
+"id": "pmid:43182377",
+"s": "PubMed",
+"c": "technology",
+"t": "A review on bone-targeted and redox-sensitive nanocarriers in bone cancer treatment",
+"l": "en",
+"by": "Ghapanvari MA, Ganji F, Shaki H et al.",
+"j": "Int J Pharm X",
+"u": "https://doi.org/10.1016/j.ijpx.2026.100733",
+"p": "2026-12-14"
+},
+{
+"id": "pmid:43182299",
+"s": "PubMed",
+"c": "development",
+"t": "Oral polyprodrug reprograms the hepatic metabolism-aging axis for systemic anti-aging",
+"l": "en",
+"by": "Zhang W, Sha Y, Luo Y et al.",
+"j": "Asian J Pharm Sci",
+"u": "https://doi.org/10.1016/j.ajps.2026.101211",
+"p": "2026-12-14"
+},
+{
+"id": "pmid:43187878",
+"s": "PubMed",
+"c": "development",
+"t": "Ibrutinib-Loaded Nanocochleates for Nose-to-Brain Delivery in Primary Central Nervous System diffuse B-cell Lymphoma: Formulation Optimization, In Vitro, Ex Vivo, and Histopathological Evaluation",
+"l": "en",
+"by": "Patil VS, Bari DB, Pardeshi CV et al.",
+"j": "Pharm Res",
+"u": "https://doi.org/10.1007/s11095-026-04243-9",
+"p": "2026-12-14"
+},
+{
+"id": "pmid:43187846",
+"s": "PubMed",
+"c": "manufacturing",
+"t": "Rationalizing Drum Filling of Spray-Dried DPI Powders: Impact of Bulk Properties, Compressibility and Process Conditions",
+"l": "en",
+"by": "Rosenbaum C, Eid S, Kadleck M et al.",
+"j": "AAPS PharmSciTech",
+"u": "https://doi.org/10.1208/s12249-026-03609-x",
+"p": "2026-12-14"
+}
+]

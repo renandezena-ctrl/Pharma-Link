@@ -1,0 +1,35 @@
+{
+ "anvisa": {
+  "conferido": "2026-12-23",
+  "data": "2026-12-23",
+  "ok": true
+ },
+ "cep": {
+  "conferido": "2026-12-23",
+  "data": "2026-12-23",
+  "ok": true
+ },
+ "dmf": {
+  "conferido": "2026-12-23",
+  "data": "2026-12-23",
+  "ok": true,
+  "trimestre": "2026-3"
+ },
+ "inpi": {
+  "conferido": "2026-12-23",
+  "data": "2026-12-19",
+  "ok": true
+ },
+ "noticias": {
+  "conferido": "2026-12-23",
+  "data": "2026-12-23",
+  "falhas": [],
+  "ok": true,
+  "robo": "2026-12-23"
+ },
+ "ob": {
+  "conferido": "2026-12-23",
+  "data": "2026-12-11",
+  "ok": true
+ }
+}

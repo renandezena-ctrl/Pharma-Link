@@ -1,0 +1,119 @@
+[
+{
+"id": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-ampliacao-de-uso-de-medicamentos-para-pacientes-pediatricos-1",
+"s": "ANVISA",
+"c": "regulatory",
+"t": "Anvisa aprova ampliação de uso de medicamentos para pacientes pediátricos",
+"l": "pt",
+"d": "Produtos são indicados para crianças com hemofilia e lúpus",
+"u": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-ampliacao-de-uso-de-medicamentos-para-pacientes-pediatricos-1",
+"p": "2026-12-21"
+},
+{
+"id": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological",
+"s": "FDA",
+"c": "regulatory",
+"t": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
+"l": "en",
+"d": "The Food and Drug Administration (FDA, Agency, or we) is proposing to amend the regulations governing the conduct of clinical investigations of drugs and biological products. If finalized, the proposed rule will revise…",
+"u": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological",
+"p": "2026-12-21"
+},
+{
+"id": "https://www.federalregister.gov/documents/2026/12/21/2026-25936/recommendations-to-reduce-the-risk-of-transmission-of-mycobacterium-tuberculosis-mtb-by-human-cells",
+"s": "FDA",
+"c": "regulatory",
+"t": "Recommendations To Reduce the Risk of Transmission of Mycobacterium tuberculosis (Mtb) by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
+"l": "en",
+"d": "The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a final guidance titled \"Recommendations To Reduce the Risk of Transmission of Mycobacterium tuberculosis (Mtb) by Human Cells…",
+"u": "https://www.federalregister.gov/documents/2026/12/21/2026-25936/recommendations-to-reduce-the-risk-of-transmission-of-mycobacterium-tuberculosis-mtb-by-human-cells",
+"p": "2026-12-21"
+},
+{
+"id": "https://www.federalregister.gov/documents/2026/12/21/2026-25935/recommendations-to-reduce-the-risk-of-transmission-of-disease-agents-associated-with-sepsis-by-human",
+"s": "FDA",
+"c": "regulatory",
+"t": "Recommendations To Reduce the Risk of Transmission of Disease Agents Associated With Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
+"l": "en",
+"d": "The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of a final guidance titled \"Recommendations To Reduce the Risk of Transmission of Disease Agents Associated with Sepsis by Human…",
+"u": "https://www.federalregister.gov/documents/2026/12/21/2026-25935/recommendations-to-reduce-the-risk-of-transmission-of-disease-agents-associated-with-sepsis-by-human",
+"p": "2026-12-21"
+},
+{
+"id": "pmid:43223836",
+"s": "PubMed",
+"c": "analytical",
+"t": "Simultaneous Determination of Baloxavir Marboxil and Baloxavir Acid in Rat Plasma by HPLC-PDA: Application to a Pharmacokinetic Study",
+"l": "en",
+"by": "Lee PH, Wang ZY, Huang PC et al.",
+"j": "Biomed Chromatogr",
+"u": "https://doi.org/10.1002/bmc.70695",
+"p": "2026-12-21"
+},
+{
+"id": "pmid:43223389",
+"s": "PubMed",
+"c": "technology",
+"t": "Enabling oral absorption of a PROTAC through a supersaturated Self-Nanoemulsifying drug delivery system",
+"l": "en",
+"by": "Nascimento ALCS, Stellflug L, Jacobs E et al.",
+"j": "Eur J Pharm Biopharm",
+"u": "https://doi.org/10.1016/j.ejpb.2026.115330",
+"p": "2026-12-21"
+},
+{
+"id": "pmid:43223388",
+"s": "PubMed",
+"c": "development",
+"t": "Evaluating Total and Unbound Cefazolin Concentrations in Plasma, Muscle, and Subcutaneous Tissue in a Juvenile Porcine Pharmacokinetic Model",
+"l": "en",
+"by": "Van Herteryck I, Hermans E, De Paepe P et al.",
+"j": "Eur J Pharm Sci",
+"u": "https://doi.org/10.1016/j.ejps.2026.107757",
+"p": "2026-12-21"
+},
+{
+"id": "pmid:43223322",
+"s": "PubMed",
+"c": "technology",
+"t": "EchoDose: B-mode release dosimetry for ultrasound-responsive composite hydrogels",
+"l": "en",
+"by": "Xiao H, Aliabouzar M, Fabiilli ML",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127788",
+"p": "2026-12-21"
+},
+{
+"id": "pmid:43222441",
+"s": "PubMed",
+"c": "solid-state",
+"t": "Characterizing the Speciation and Oxidation State of SnF2 in Model Toothpastes by 31P, 117/119Sn and 17O Solution and Solid-State NMR Spectroscopy",
+"l": "en",
+"by": "Bequette JP, Awosanya E, Brinzari TV et al.",
+"j": "Mol Pharm",
+"u": "https://doi.org/10.1021/acs.molpharmaceut.6c01163",
+"p": "2026-12-21"
+},
+{
+"id": "pmid:43219778",
+"s": "PubMed",
+"c": "technology",
+"t": "Sequential-releasing nanoparticles for PD-L1+ efflux extracellular vesicle blocking-primed chemo-immunotherapy against triple-negative breast cancer",
+"l": "en",
+"by": "Chi X, Luo N, Jin W et al.",
+"j": "Asian J Pharm Sci",
+"u": "https://doi.org/10.1016/j.ajps.2026.101229",
+"p": "2026-12-21"
+},
+{
+"id": "pmid:43219574",
+"s": "PubMed",
+"c": "manufacturing",
+"t": "Surface modification strategies for cell membrane‑coating formulations: Preparation, functional tuning and therapeutic applications",
+"l": "en",
+"by": "Zhang Y, Zhu L, Yang Y et al.",
+"j": "Asian J Pharm Sci",
+"u": "https://doi.org/10.1016/j.ajps.2026.101227",
+"p": "2026-12-21"
+}
+]

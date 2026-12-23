@@ -1,0 +1,132 @@
+[
+{
+"id": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-disponibiliza-deposito-de-pedidos-de-patentes-via-api-em-15-1",
+"s": "INPI",
+"c": "patents",
+"t": "INPI disponibiliza depósito de pedidos de patentes via API em 15/1",
+"l": "pt",
+"u": "https://www.gov.br/inpi/pt-br/central-de-conteudo/noticias/inpi-disponibiliza-deposito-de-pedidos-de-patentes-via-api-em-15-1",
+"p": "2026-12-17"
+},
+{
+"id": "pmid:43205854",
+"s": "PubMed",
+"c": "development",
+"t": "In vitro-in vivo correlation and absolute ocular bioavailability of topical ophthalmic indomethacin suspensions",
+"l": "en",
+"by": "Posio S, Pilipenko I, Puranen J et al.",
+"j": "Eur J Pharm Sci",
+"u": "https://doi.org/10.1016/j.ejps.2026.107752",
+"p": "2026-12-17"
+},
+{
+"id": "pmid:43205805",
+"s": "PubMed",
+"c": "development",
+"t": "Development of an aqueous dispersion-coated colon-targeted tablet system for Sophora alopecuroides L. against ulcerative colitis: from pharmacological validation to translational formulation engineering",
+"l": "en",
+"by": "Cai Z, Meng S, Zeng H et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127795",
+"p": "2026-12-17"
+},
+{
+"id": "pmid:43205804",
+"s": "PubMed",
+"c": "technology",
+"t": "Multiscale PK-PD modeling of nanocarrier-mediated thrombolysis: intrathrombus transport, reaction dynamics, and dosing-regimen analysis",
+"l": "en",
+"by": "Zhang Y, Yang Y, Yu X et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127802",
+"p": "2026-12-17"
+},
+{
+"id": "pmid:43205570",
+"s": "PubMed",
+"c": "development",
+"t": "Routine 28-day repeated-dose oral toxicity studies add limited value to the safety assessment of newly expressed proteins in GM crops: a retrospective analysis",
+"l": "en",
+"by": "Attene-Ramos MS, Anderson BF, Wang R et al.",
+"j": "Regul Toxicol Pharmacol",
+"u": "https://doi.org/10.1016/j.yrtph.2026.106319",
+"p": "2026-12-17"
+},
+{
+"id": "pmid:43203841",
+"s": "PubMed",
+"c": "innovation",
+"t": "Data-Enhanced Drug Solubility Prediction: A Hybrid COSMO-RS and Machine Learning Approach",
+"l": "en",
+"by": "Xu X, Kazemi P",
+"j": "Mol Pharm",
+"u": "https://doi.org/10.1021/acs.molpharmaceut.6c00714",
+"p": "2026-12-17"
+},
+{
+"id": "pmid:43203140",
+"s": "PubMed",
+"c": "technology",
+"t": "pH-Responsive Polyvinyl Alcohol-Carbopol/Itaconic Acid Hydrogel Microparticles for Controlled Release of Fenofibrate: An Integrated Experimental and Molecular Simulation Study",
+"l": "en",
+"by": "Ullah H, Chiu IH, Eshaghi Malekshah R et al.",
+"j": "Drug Dev Ind Pharm",
+"u": "https://doi.org/10.1080/03639045.2026.2777923",
+"p": "2026-12-17"
+},
+{
+"id": "pmid:43202696",
+"s": "PubMed",
+"c": "analytical",
+"t": "Micellar Electrokinetic Chromatography (MEKC) as an In Vitro Screening Tool to Assess the Interactions between Oral Peptide Drugs and Endogenous Bile Acid Micelles",
+"l": "en",
+"by": "Al-Tamimi Z, Warnakula I, Feng M et al.",
+"j": "Mol Pharm",
+"u": "https://doi.org/10.1021/acs.molpharmaceut.6c00798",
+"p": "2026-12-17"
+},
+{
+"id": "pmid:43202693",
+"s": "PubMed",
+"c": "technology",
+"t": "Taxus Chinensis Leaf-Derived Extracellular Vesicle-Like Nanoparticles: a Promising Oral Nanocarrier for Paclitaxel Delivery against Breast Cancer",
+"l": "en",
+"by": "Chen X, Pan X, Zhao J et al.",
+"j": "Mol Pharm",
+"u": "https://doi.org/10.1021/acs.molpharmaceut.6c01343",
+"p": "2026-12-17"
+},
+{
+"id": "pmid:43202196",
+"s": "PubMed",
+"c": "manufacturing",
+"t": "Large spray-freeze-dried particles achieve efficient pulmonary deposition of semaglutide through controlled fragmentation",
+"l": "en",
+"by": "Rautenberg A, Stocks A, Vázquez-Olvera JI et al.",
+"j": "Int J Pharm X",
+"u": "https://doi.org/10.1016/j.ijpx.2026.100732",
+"p": "2026-12-17"
+},
+{
+"id": "pmid:43202141",
+"s": "PubMed",
+"c": "manufacturing",
+"t": "Tablet lamination due to air entrapment: New results on the impact of compression cycle",
+"l": "en",
+"by": "Madi C, Bertels J, Mazel V",
+"j": "Int J Pharm X",
+"u": "https://doi.org/10.1016/j.ijpx.2026.100730",
+"p": "2026-12-17"
+},
+{
+"id": "pmid:43202133",
+"s": "PubMed",
+"c": "analytical",
+"t": "Recent advances and trends in the characterization of triterpenoids in traditional Chinese medicine utilizing liquid chromatography-mass spectrometry",
+"l": "en",
+"by": "Wen T, Guan W, Li Y et al.",
+"j": "J Pharm Anal",
+"u": "https://doi.org/10.1016/j.jpha.2026.101632",
+"p": "2026-12-17"
+}
+]
