@@ -20,13 +20,18 @@ jobs:
         run: |
           if git fetch -q --depth 1 origin dados; then git archive FETCH_HEAD | tar x; else echo "no data branch yet"; fi
       - name: Look for news and new data
+        continue-on-error: true # the pages are still rebuilt with what is there
         # A push only rebuilds the pages, unless its message has [atualizar].
         if: github.event_name != 'push' || contains(github.event.head_commit.message, '[atualizar]')
         run: |
-          if [ -f content/diario/estado.json ]; then python3 scripts/atualizar.py; else python3 scripts/atualizar.py --desde "$(date -d '-14 days' +%F)"; fi
+          set -o pipefail; mkdir -p /tmp/dados
+          # The first run also fills the two weeks before it.
+          if grep -qs '"robo"' content/diario/estado.json; then D=(); else D=(--desde "$(date -d '-14 days' +%F)"); fi
+          python3 scripts/atualizar.py "${D[@]}" 2>&1 | tee /tmp/dados/robo.log
           git add content/diario
-          git $ROBO commit -qm "Atualização diária" && for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && break; sleep 5; done
-          mkdir -p /tmp/dados/public/apps && cp -r --parents public/apps/ifa/*.csv public/apps/ifa/*.json public/apps/patentes/*.csv /tmp/dados
+          git diff --cached --quiet || git $ROBO commit -qm "Atualização diária"
+          for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && break; sleep 5; done
+          shopt -s nullglob; cp --parents public/apps/ifa/*.csv public/apps/ifa/*.json public/apps/patentes/*.csv /tmp/dados
           cd /tmp/dados && git init -q -b dados && git add -A && git $ROBO commit -qm "Dados das ferramentas" && git push -qf "$REPO" dados
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }

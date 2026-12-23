@@ -12,7 +12,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IFA, PAT, DIA = (os.path.join(RAIZ, p) for p in ('public/apps/ifa/', 'public/apps/patentes/', 'content/diario/'))
 UA = 'PharmaLinkBot/1.0 (+https://renandezena-ctrl.github.io/Pharma-Link/; pharma.link.contact.site@gmail.com)'
 SP = ZoneInfo('America/Sao_Paulo'); HOJE = dt.datetime.now(SP).date().isoformat()
-csv.field_size_limit(1 << 30)
+csv.field_size_limit(1 << 30); os.makedirs(DIA, exist_ok=True)
 
 def abre(url, metodo='GET', vezes=4):
     for k in range(vezes):
