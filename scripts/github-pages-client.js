@@ -56,7 +56,7 @@
     if (e.company_name) advertise(f);
     else if (e.topic) {
       const cards = [...document.querySelectorAll('[data-nota], [data-resumos] + div > *')], days = [...document.querySelectorAll('[data-dia]')], own = document.querySelector('[data-resumos]'), g = f, none = document.createElement('p');
-      none.className = 'lead'; none.hidden = true; none.setAttribute('role', 'status'); none.textContent = t('Nothing published on this yet.', 'Ainda não há publicações sobre isto.'); g.after(none);
+      none.className = 'lead'; none.hidden = true; none.setAttribute('role', 'status'); none.textContent = own ? t('Nothing published on this yet.', 'Ainda não há publicações sobre isto.') : t('No video on this yet.', 'Ainda não há vídeos sobre isto.'); g.after(none);
       const run = (x) => {
         x?.preventDefault(); let n = 0; const q = e.q.value.trim().toLowerCase(), topic = e.topic.value && e.topic.selectedOptions[0].text;
         for (const c of cards) { const ok = (!topic || [...c.querySelectorAll('.tag')].some((k) => k.textContent === topic)) && c.textContent.toLowerCase().includes(q); c.style.display = ok ? '' : 'none'; n += ok; }

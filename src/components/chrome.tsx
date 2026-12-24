@@ -20,7 +20,7 @@ export function Header({ lang }: { lang: Lang }) {
   const path = plain(usePathname()), menu = useRef<HTMLDetailsElement>(null);
   useEffect(() => { if (menu.current) menu.current.open = false; }, [path]);
   const on = (p: string) => (p === '/' ? path === '/' : path.startsWith(p));
-  const items = (cls: string, act: string) => NAV.map((n) => (
+  const items = (cls: string, act: string, list = NAV) => list.map((n) => (
     <Link key={n.path} href={href(lang, n.path)} prefetch={false} aria-current={on(n.path) ? 'page' : undefined} className={`${cls} ${on(n.path) ? act : ''}`}>{n[lang]}</Link>));
   return (
     <header className="sticky top-0 z-20 border-b border-line bg-white">
@@ -35,8 +35,8 @@ export function Header({ lang }: { lang: Lang }) {
           </nav>
         </details>
       </div>
-      <nav aria-label={L(lang, 'Main menu', 'Menu principal')} className="wrap hidden justify-between gap-x-3 min-[1230px]:flex">
-        {items('-mb-px flex min-h-11 items-center border-b-[3px] border-transparent text-sm font-medium whitespace-nowrap hover:text-[#1257c9]', '!border-tech font-bold')}</nav>
+      <nav aria-label={L(lang, 'Main menu', 'Menu principal')} className="wrap hidden justify-between gap-x-2 min-[1230px]:flex">
+        {items('-mb-px flex min-h-11 items-center border-b-[3px] border-transparent text-[13.5px] font-medium whitespace-nowrap hover:text-[#1257c9]', '!border-tech font-bold', NAV.slice(1))}</nav>
     </header>
   );
 }

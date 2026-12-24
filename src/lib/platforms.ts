@@ -10,7 +10,7 @@ export const PLATFORMS = [
     pt: { sub: 'Inteligência de IFA', text: 'Sistema de inteligência mercadológica para identificação e prospecção de insumos farmacêuticos ativos, oportunidades de mercado, fabricantes e fornecedores.', cta: 'ACESSAR INTELIGÊNCIA DE IFA', feats: ['DMFs da FDA e CEPs europeus cruzados', 'IFAs com muita demanda e poucas fontes', 'Funil de fornecedores com documentos e notas', 'E-mails de consulta em inglês e português'] } },
 ] as const;
 type Text = { name?: string; sub: string; text: string; cta: string; feats: readonly string[] };
-/** Everything shown on the Platforms page: the three tools above plus the news and the scientific search. */
+/** Everything shown on the Platforms page: the three tools above plus the news, the scientific search and the videos. */
 export const cardColor = (id: string) => CARDS.find((c) => c.id === id)?.color;
 export const CARDS: readonly { id: string; path: string; name: string; color: string; en: Text; pt: Text }[] = [...PLATFORMS,
   { id: 'news', path: '/scientific-news', name: 'Notícias Científicas', color: '#0e6377',
@@ -19,4 +19,7 @@ export const CARDS: readonly { id: string; path: string; name: string; color: st
   { id: 'search', path: '/scientific-search', name: 'Consulta Bibliográfica', color: '#a3195b',
     en: { name: 'Literature Search', sub: 'Papers and molecules', text: 'One search across several scientific databases, with repeated papers merged and the data of the molecule when you look for an active ingredient.', cta: 'SEARCH THE DATABASES', feats: ['PubMed, Europe PMC, OpenAlex, Crossref, DOAJ and SciELO', 'Open access journals of pharmacy and chemistry', 'Molecule data from PubChem and ChEMBL', 'Terms in Portuguese are searched in English', 'Filter by year and by database'] },
     pt: { sub: 'Artigos e moléculas', text: 'Uma só busca em várias bases científicas, sem artigos repetidos e com os dados da molécula quando você procura um ativo.', cta: 'PESQUISAR NAS BASES', feats: ['PubMed, Europe PMC, OpenAlex, Crossref, DOAJ e SciELO', 'Revistas de farmácia e química de acesso aberto', 'Dados da molécula no PubChem e no ChEMBL', 'Termos em português buscados em inglês', 'Filtro por ano e por base'] } },
+  { id: 'videos', path: '/technical-videos', name: 'Vídeos Técnicos', color: '#3d4250',
+    en: { name: 'Technical Videos', sub: 'Lessons and case studies', text: 'Video lessons with case studies in pharmaceutical science, technology and regulation.', cta: 'SEE THE VIDEOS', feats: ['Case studies explained', 'Summary and main points of each lesson', 'Supporting material to read further', 'Filter by topic'] },
+    pt: { sub: 'Videoaulas e estudos de caso', text: 'Videoaulas com estudos de caso em ciência, tecnologia e regulação farmacêutica.', cta: 'VER OS VÍDEOS', feats: ['Estudos de caso comentados', 'Resumo e pontos principais de cada aula', 'Materiais de apoio para consulta', 'Filtro por tema'] } },
 ];

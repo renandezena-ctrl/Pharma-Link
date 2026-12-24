@@ -21,6 +21,14 @@ As notícias ficam em `content/diario/AAAA-MM-DD.json` e não são apagadas. Os 
 
 Para atualizar na hora: aba **Actions**, **GitHub Pages**, **Run workflow**.
 
+## Publicar uma videoaula
+
+1. Envie o vídeo ao YouTube, como **Público** ou **Não listado**, com a incorporação permitida.
+2. No GitHub, abra `content/videos.mjs`, clique no lápis e copie o modelo do topo para dentro de `[ ]`, sem as barras `//` do começo das linhas.
+3. Preencha e clique em **Commit changes**. A página da aula é criada sozinha, em português e em inglês.
+
+Uma aula com link, data ou tema errado fica de fora e o aviso aparece no registro da execução. Se faltar uma aspa ou vírgula, a execução falha e o site continua como estava.
+
 ## O que muda em relação à versão completa
 
 O GitHub Pages só entrega arquivos prontos. Funcionam as páginas, as três ferramentas, as buscas ao vivo e os downloads. **Não funcionam** o contador próprio do site e a administração, que precisam do servidor e do banco descritos em [PUBLICACAO.md](PUBLICACAO.md).
