@@ -1,0 +1,122 @@
+[
+{
+"id": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/anvisa-publica-boletim-de-farmacovigilancia-sobre-identificacao-de-riscos-associados-a-medicamentos-1",
+"s": "ANVISA",
+"c": "regulatory",
+"t": "Anvisa publica Boletim de Farmacovigilância sobre identificação de riscos associados a medicamentos",
+"l": "pt",
+"d": "Publicação aborda análise de sinais de segurança, uso de IA e importância das notificações de eventos adversos",
+"u": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/anvisa-publica-boletim-de-farmacovigilancia-sobre-identificacao-de-riscos-associados-a-medicamentos-1",
+"p": "2026-12-23"
+},
+{
+"id": "pmid:43234314",
+"s": "PubMed",
+"c": "excipients",
+"t": "Sensitive and selective detection of trace nitrite in pharmaceutical excipients via diazotization-coupling reaction-based surface-enhanced Raman scattering",
+"l": "en",
+"by": "Takayama T, Suzuki H, Fukami T",
+"j": "J Pharm Sci",
+"u": "https://doi.org/10.1016/j.xphs.2026.104665",
+"p": "2026-12-23"
+},
+{
+"id": "pmid:43234157",
+"s": "PubMed",
+"c": "development",
+"t": "Development of a general semi-mechanistic pharmacokinetic model for periocular drug delivery",
+"l": "en",
+"by": "Toffoletto N, Trocóniz IF, Pescina S",
+"j": "Eur J Pharm Sci",
+"u": "https://doi.org/10.1016/j.ejps.2026.107762",
+"p": "2026-12-23"
+},
+{
+"id": "pmid:43234028",
+"s": "PubMed",
+"c": "technology",
+"t": "Bulk lipid liquid crystal implants for sustained ocular bevacizumab delivery: physicochemical characterization and in vitro performance",
+"l": "en",
+"by": "Blanco-Fernández G, Blanco-Fernández B, Fraga-López FJ et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127837",
+"p": "2026-12-23"
+},
+{
+"id": "pmid:43234027",
+"s": "PubMed",
+"c": "manufacturing",
+"t": "Controlled ice nucleation drives faster reconstitution and bubble dissipation in freeze-dried high-concentration monoclonal antibody formulations",
+"l": "en",
+"by": "Ding ZL, Jia C, Jin Z et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127834",
+"p": "2026-12-23"
+},
+{
+"id": "pmid:43234026",
+"s": "PubMed",
+"c": "technology",
+"t": "Ex vivo investigation of atorvastatin-loaded polymeric micelles for trans-scleral delivery to the back of the eye",
+"l": "en",
+"by": "Davolio I, Delledonne A, Bianchera A et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127786",
+"p": "2026-12-23"
+},
+{
+"id": "pmid:43234025",
+"s": "PubMed",
+"c": "excipients",
+"t": "Cellulose microfibers enhance the mechanical performance of HPMCAS filaments for 3D printing of enteric dosage forms",
+"l": "en",
+"by": "Li H, Choueib M, Chen K et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127835",
+"p": "2026-12-23"
+},
+{
+"id": "pmid:43233541",
+"s": "PubMed",
+"c": "analytical",
+"t": "Dual-platform mass spectrometry profiling and network-based prioritization of Shangke Jiegu Tablet: Immunomodulatory observations and implications for tibial nonunion",
+"l": "en",
+"by": "Qian W, Zeng J",
+"j": "J Pharm Biomed Anal",
+"u": "https://doi.org/10.1016/j.jpba.2026.117807",
+"p": "2026-12-23"
+},
+{
+"id": "pmid:43233540",
+"s": "PubMed",
+"c": "technology",
+"t": "Untargeted LC-QTOF-MS lipidomic and transcriptomic integration define the metabolic rerouting of amyloid-beta toxicity in SH-SY5Y cells and its reversal by a novel 1,2,3-triazole-based compound",
+"l": "en",
+"by": "Shaik KM, Saha P, Kumari A et al.",
+"j": "J Pharm Biomed Anal",
+"u": "https://doi.org/10.1016/j.jpba.2026.117834",
+"p": "2026-12-23"
+},
+{
+"id": "pmid:43233539",
+"s": "PubMed",
+"c": "analytical",
+"t": "Beyond molecular weight distributions: Molecular characterizations of functional polymers in pharmaceutics with polymer interaction chromatography",
+"l": "en",
+"by": "Wang Y, Baker DTA, Eldridge BK",
+"j": "J Pharm Biomed Anal",
+"u": "https://doi.org/10.1016/j.jpba.2026.117835",
+"p": "2026-12-23"
+},
+{
+"id": "pmid:43231389",
+"s": "PubMed",
+"c": "development",
+"t": "Impact of Gelucire 48/16 on Solubility and Permeability Enhancement of Gliclazide using Solid Dispersion Techniques",
+"l": "en",
+"by": "Hussein NR, Ibrahim BA, Omer HK et al.",
+"j": "Drug Dev Ind Pharm",
+"u": "https://doi.org/10.1080/03639045.2026.2782548",
+"p": "2026-12-23"
+}
+]
