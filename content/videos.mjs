@@ -16,6 +16,31 @@
 // Temas: industry, development, research, technology, solid-state, apis, excipients, analytical, regulatory, patents, innovation, quality-control, manufacturing
 export default [
 {
+  youtube: 'https://youtube.com/shorts/5CKHD6FhrGo',
+  data: '2026-12-24',
+  tema: 'quality-control',
+  duracao: '1 min 22 s',
+  formato: '4:5',
+  titulo: 'O laudo do fornecedor não basta: 3 lições de uma warning letter da FDA', titulo_en: 'The supplier certificate is not enough: 3 lessons from an FDA warning letter',
+  caso: `Em dezembro de 2026, a FDA publicou uma warning letter enviada a um fabricante de medicamentos isentos de prescrição em Atlanta, depois de uma inspeção em junho. O vídeo resume três falhas apontadas pela agência.
+
+Matérias-primas: o etanol foi aceito com um laudo sem análise de impurezas, como o metanol, e a glicerina foi usada sem teste próprio para dietilenoglicol (DEG) e etilenoglicol (EG). A carta não relata contaminação encontrada.
+
+Investigações: um resultado fora de especificação aos 12 meses de estabilidade foi atribuído à evaporação da amostra, sem justificativa científica suficiente para a FDA. No sistema de água, a bactéria Ralstonia pickettii reapareceu entre julho de 2024 e maio de 2026.
+
+Unidade da qualidade: faltou controle adequado sobre validação, laboratório e estabilidade.`,
+  caso_en: `In December 2026, the FDA published a warning letter sent to a manufacturer of over-the-counter medicines in Atlanta, after an inspection in June. The video, in Portuguese, sums up three failures raised by the agency.
+
+Raw materials: ethanol was accepted with a certificate that had no analysis of impurities such as methanol, and glycerin was used with no in-house test for diethylene glycol (DEG) and ethylene glycol (EG). The letter does not report any contamination found.
+
+Investigations: an out-of-specification result at 12 months of stability was put down to evaporation of the sample, without enough scientific justification for the FDA. In the water system, the bacterium Ralstonia pickettii kept coming back between July 2024 and May 2026.
+
+Quality unit: there was no adequate control over validation, laboratory and stability.`,
+  pontos: ['Confirme o laudo do fornecedor com testes próprios, sobretudo metanol no etanol e DEG e EG na glicerina.', 'Só invalide um resultado fora de especificação com causa demonstrada, e avalie os outros lotes.', 'Contaminação que se repete na água pede causa raiz e ação que resolva.', 'A FDA pediu resposta em 15 dias úteis, testes de amostras retidas em até 30 dias e a revisão de três anos de resultados invalidados.'],
+  pontos_en: ['Confirm the supplier certificate with your own tests, above all methanol in ethanol and DEG and EG in glycerin.', 'Invalidate an out-of-specification result only with a demonstrated cause, and assess the other batches.', 'Contamination that keeps returning in water calls for a root cause and an action that solves it.', 'The FDA asked for a reply in 15 working days, tests of retained samples within 30 days and a review of three years of invalidated results.'],
+  materiais: [['FDA, warning letter 320-27-31, S.S.S. Company, Dec 10, 2026', 'https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/sss-company-738500-international']],
+},
+{
   youtube: 'https://youtube.com/shorts/zbXa_rZA8j8',
   data: '2026-12-24',
   tema: 'excipients',
