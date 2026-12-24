@@ -9,7 +9,7 @@ export function VideoCard({ v, lang }: { v: Video; lang: Lang }) {
       <Link className="group block" href={href(lang, `/technical-videos/${v.slug}`)}>
         <span className="relative block aspect-video overflow-hidden rounded-xl bg-[#3d4250]">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`} alt="" loading="lazy" className="size-full object-cover" />
+          <img src={v.cover} alt="" loading="lazy" className={`size-full ${v.ratio ? 'object-contain' : 'object-cover'}`} />
           <svg viewBox="0 0 64 64" className="absolute inset-0 m-auto size-16" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#0a1c40" fillOpacity=".88" /><path d="M26 20v24l19-12z" fill="#fff" /></svg>
           {v.duracao && <span className="absolute bottom-2 right-2 rounded bg-navy px-2 py-0.5 text-sm font-semibold text-white">{v.duracao}</span>}
         </span>
