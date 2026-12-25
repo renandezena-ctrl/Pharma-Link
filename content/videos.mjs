@@ -16,6 +16,35 @@
 // Temas: industry, development, research, technology, solid-state, apis, excipients, analytical, regulatory, patents, innovation, quality-control, manufacturing
 export default [
 {
+  youtube: 'https://youtube.com/shorts/UPd1YPpsR88',
+  data: '2026-12-25',
+  tema: 'patents',
+  duracao: '1 min 14 s',
+  formato: '4:5',
+  titulo: 'A patente principal da semaglutida venceu no Brasil em março de 2026. Isso encerra o assunto? Não.', titulo_en: 'The main semaglutide patent expired in Brazil in March 2026. Is that the end of it? No.',
+  caso: `A patente principal da semaglutida venceu no Brasil em 20 de março de 2026. Mas a Novo Nordisk tem um novo pedido no INPI, o BR 11 2026 004196, ainda pendente.
+
+O alvo agora é a dose. O pedido internacional reivindica a semaglutida para controle do peso, aplicada sob a pele, em cerca de 7,2 mg por semana, o triplo da dose de 2,4 mg. Também cita doença cardiovascular, hepática (MASH) e renal crônica.
+
+No estudo do pedido, com 1.407 adultos com obesidade e 72 semanas, a redução média de peso foi de 20,7% com 7,2 mg, 17,5% com 2,4 mg e 2,4% com placebo, em uma estimativa que supõe o tratamento mantido. Os efeitos gastrointestinais também foram mais frequentes: 70,8%, 61,2% e 42,8%.
+
+Se virar patente, o fim estimado é 15 de janeiro de 2046. As reivindicações em análise no Brasil podem ser diferentes do texto internacional.
+
+Conteúdo informativo. Não é orientação médica nem jurídica.`,
+  caso_en: `The main semaglutide patent expired in Brazil on 20 March 2026. But Novo Nordisk has a new application at the Brazilian patent office (INPI), BR 11 2026 004196, still pending.
+
+The target now is the dose. The international application claims semaglutide for weight management, given under the skin, at about 7.2 mg per week, three times the 2.4 mg dose. It also mentions cardiovascular disease, liver disease (MASH) and chronic kidney disease.
+
+In the study in the application, with 1,407 adults with obesity over 72 weeks, the average weight reduction was 20.7% with 7.2 mg, 17.5% with 2.4 mg and 2.4% with placebo, in an estimate that assumes treatment was kept up. Gastrointestinal effects were also more frequent: 70.8%, 61.2% and 42.8%.
+
+If it becomes a patent, the estimated end is 15 January 2046. The claims under review in Brazil may differ from the international text. The video is in Portuguese.
+
+For information only. This is not medical or legal advice.`,
+  pontos: ['Pedido não é patente: ele ainda passa pelo exame do INPI e pode ser reduzido, alterado ou negado.', 'O fim da patente da molécula não encerra a análise de liberdade de operação.', 'Quem desenvolve semaglutida precisa olhar também dose, uso e formulação.'],
+  pontos_en: ['An application is not a patent: INPI still has to examine it, and it can be narrowed, changed or refused.', 'The end of the molecule patent does not close the freedom to operate analysis.', 'Anyone developing semaglutide also needs to look at dose, use and formulation.'],
+  materiais: [['Avalia Patentes, Pharma Link: BR 11 2026 004196', 'https://renandezena-ctrl.github.io/Pharma-Link/pt/avalia-patentes/'], ['Anvisa, 20/03/2026: semaglutida', 'https://agenciagov.ebc.com.br/noticias/202603/anvisa-divulga-atualizacao-sobre-pedidos-de-registro-de-semaglutida']],
+},
+{
   youtube: 'https://youtube.com/shorts/5CKHD6FhrGo',
   data: '2026-12-24',
   tema: 'quality-control',
