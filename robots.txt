@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://renandezena-ctrl.github.io/Pharma-Link/sitemap.xml
