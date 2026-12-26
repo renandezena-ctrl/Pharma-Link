@@ -1,0 +1,24 @@
+[
+{
+"id": "pmid:43241868",
+"s": "PubMed",
+"c": "development",
+"t": "Beyond compliance and comfort: a pharmaco-economic and lifecycle assessment of oral vs. parenteral drug delivery",
+"l": "en",
+"by": "Taghavian A, Park SJ, Lee YK et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127818",
+"p": "2026-12-25"
+},
+{
+"id": "pmid:43241806",
+"s": "PubMed",
+"c": "quality-control",
+"t": "Propagating in vitro dissolution-parameter uncertainty into PBBM-derived safe spaces for carbamazepine immediate-release products",
+"l": "en",
+"by": "Zarzoso-Foj J, Cuquerella-Gilabert M, Reig-López J et al.",
+"j": "Eur J Pharm Biopharm",
+"u": "https://doi.org/10.1016/j.ejpb.2026.115333",
+"p": "2026-12-25"
+}
+]
