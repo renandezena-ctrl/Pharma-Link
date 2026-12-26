@@ -12,7 +12,7 @@
  "dmf": {
   "conferido": "2026-12-26",
   "data": "2026-12-26",
-  "ok": true,
+  "ok": false,
   "trimestre": "2026-3"
  },
  "inpi": {
@@ -23,13 +23,15 @@
  "noticias": {
   "conferido": "2026-12-26",
   "data": "2026-12-26",
-  "falhas": [],
+  "falhas": [
+   "FDA"
+  ],
   "ok": true,
   "robo": "2026-12-23"
  },
  "ob": {
   "conferido": "2026-12-26",
   "data": "2026-12-11",
-  "ok": true
+  "ok": false
  }
 }
