@@ -16,6 +16,39 @@
 // Temas: industry, development, research, technology, solid-state, apis, excipients, analytical, regulatory, patents, innovation, quality-control, manufacturing
 export default [
 {
+  youtube: 'https://youtube.com/shorts/Sn3jHxJz3OU',
+  data: '2026-12-25',
+  tema: 'patents',
+  duracao: '1 min 40 s',
+  formato: '4:5',
+  titulo: 'Uso de ramnolipídeo contra a inflamação do envelhecimento e a senescência celular', titulo_en: 'Rhamnolipid against the inflammation of ageing and cellular senescence',
+  caso: `A Natura pediu ao INPI a patente BR 10 2026 005249-3, publicada em agosto de 2026. O ativo é o ramnolipídeo, um biossurfactante com uma parte de açúcar (ramnose) e caudas de ácido graxo.
+
+Processo: a bactéria Pseudomonas aeruginosa fermenta óleo de andiroba (60 g/L) por 5 a 7 dias, com recirculação de espuma. O rendimento é de 20 a 22 g/L, seguido de centrifugação e spray dryer.
+
+Resultados: em células expostas à radiação UVB por sete dias, o extrato a 0,003% reduziu a interleucina 8 (56%), a p21 (43%), a interleucina 6 (32%), a p53 (30%) e a MMP-12 (16%). Na p21, o efeito cresceu com a dose.
+
+Limites: o p16 não mudou, embora seja citado na reivindicação 4. Os dados são só in vitro, e o pedido não informa o número de amostras de cada ensaio.
+
+A empresa já tem uma patente, depositada em 2017, do processo com resíduo de andiroba ou murumuru. Agora reivindica também o uso contra o envelhecimento da pele. Se o pedido virar patente, o fim estimado é 5 de março de 2046.
+
+Conteúdo informativo. Não é orientação médica nem jurídica.`,
+  caso_en: `Natura filed patent application BR 10 2026 005249-3 at the Brazilian patent office (INPI), published in August 2026. The active is rhamnolipid, a biosurfactant with a sugar part (rhamnose) and fatty acid tails.
+
+Process: the bacterium Pseudomonas aeruginosa ferments andiroba oil (60 g/L) for 5 to 7 days, with foam recirculation. The yield is 20 to 22 g/L, followed by centrifugation and spray drying.
+
+Results: in cells exposed to UVB radiation for seven days, the extract at 0.003% reduced interleukin 8 (56%), p21 (43%), interleukin 6 (32%), p53 (30%) and MMP-12 (16%). For p21, the effect grew with the dose.
+
+Limits: p16 did not change, although claim 4 mentions it. The data are in vitro only, and the application does not state the number of samples in each assay.
+
+The company already has a patent, filed in 2017, on the process with andiroba or murumuru residue. It now also claims the use against skin ageing. If the application becomes a patent, the estimated end is 5 March 2046. The video is in Portuguese.
+
+For information only. This is not medical or legal advice.`,
+  pontos: ['Pedido não é patente: o INPI ainda vai examinar a novidade e a atividade inventiva.', 'Compare as reivindicações com os dados: um marcador reivindicado pode não ter mostrado efeito.', 'A patente anterior da própria empresa também conta na análise de novidade.', 'Resultado em células não garante o mesmo efeito em pessoas.'],
+  pontos_en: ['An application is not a patent: INPI still has to examine novelty and inventive step.', 'Compare the claims with the data: a marker in the claims may have shown no effect.', 'The company\'s own earlier patent also counts in the novelty analysis.', 'A result in cells does not guarantee the same effect in people.'],
+  materiais: [['Avalia Patentes, Pharma Link: BR 10 2026 005249-3', 'https://renandezena-ctrl.github.io/Pharma-Link/pt/avalia-patentes/'], ['US 10,801,053 B2: ramnolipídeo com resíduo de andiroba ou murumuru', 'https://patents.google.com/patent/US10801053B2/en']],
+},
+{
   youtube: 'https://youtube.com/shorts/UPd1YPpsR88',
   data: '2026-12-25',
   tema: 'patents',
