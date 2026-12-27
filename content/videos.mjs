@@ -16,6 +16,39 @@
 // Temas: industry, development, research, technology, solid-state, apis, excipients, analytical, regulatory, patents, innovation, quality-control, manufacturing
 export default [
 {
+  youtube: 'https://youtube.com/shorts/rANvzxsqFGM',
+  data: '2026-12-27',
+  tema: 'excipients',
+  duracao: '1 min 35 s',
+  formato: '4:5',
+  titulo: 'Ajuste das propriedades reológicas de suspensões veterinárias', titulo_en: 'Adjusting the rheological properties of veterinary suspensions',
+  caso: `Viscosidade alta não basta para estabilizar uma suspensão: ela só atrasa a queda das partículas. O que as mantém suspensas é a tensão de escoamento, o mínimo para o líquido começar a fluir.
+
+O exemplo é uma suspensão oral para animais com 10% de triclabendazol. O estabilizante, 1,4% da fórmula, combina celulose microcristalina e carboximetilcelulose. A suspensão ficou com viscosidade de 2,7 Pa·s e tensão de escoamento de 5 Pa.
+
+Preparo: a celulose é dispersa só em água, com baixo cisalhamento. Depois, o alto cisalhamento ativa a rede. Após 15 minutos de repouso, entram os outros ingredientes.
+
+Uso: na dosagem, o gel flui. A viscosidade cai cerca de 160 vezes quando a taxa de cisalhamento vai de 0,1 para 100 por segundo. Em repouso, a estrutura volta: 20% em segundos, 50% em pouco mais de 4 minutos e 100% em 24 horas.
+
+Limites: os dados são do fabricante do excipiente (JRS Pharma), a curva de viscosidade foi medida sem o fármaco e o folheto não mostra os resultados de estabilidade.
+
+Conteúdo técnico informativo.`,
+  caso_en: `High viscosity is not enough to stabilise a suspension: it only slows the settling of the particles. What keeps them suspended is the yield stress, the minimum needed for the liquid to start flowing.
+
+The example is an oral suspension for animals with 10% triclabendazole. The stabiliser, 1.4% of the formula, combines microcrystalline cellulose and carboxymethylcellulose. The suspension had a viscosity of 2.7 Pa·s and a yield stress of 5 Pa.
+
+Preparation: the cellulose is dispersed in water alone, at low shear. High shear then activates the network. After 15 minutes of rest, the other ingredients are added.
+
+Use: during dosing, the gel flows. Viscosity falls about 160-fold when the shear rate goes from 0.1 to 100 per second. At rest, the structure returns: 20% within seconds, 50% in just over 4 minutes and 100% in 24 hours.
+
+Limits: the data come from the excipient manufacturer (JRS Pharma), the viscosity curve was measured without the drug, and the brochure does not show the stability results. The video is in Portuguese.
+
+Technical content, for information only.`,
+  pontos: ['Meça a tensão de escoamento, não só a viscosidade.', 'A ordem de preparo importa: ative a celulose em água antes de juntar os outros ingredientes.', 'O gel precisa fluir na dosagem e recuperar a estrutura em repouso (tixotropia).', 'Confirme os dados do fornecedor na sua própria fórmula, com o fármaco.'],
+  pontos_en: ['Measure the yield stress, not only the viscosity.', 'The order of preparation matters: activate the cellulose in water before adding the other ingredients.', 'The gel must flow during dosing and recover its structure at rest (thixotropy).', 'Confirm the supplier\'s data in your own formula, with the drug.'],
+  materiais: [['Folheto técnico da JRS Pharma (PDF, em inglês)', 'https://cms.jrs.de/pharma-wAssets/docs/technical-information/ti-mcg-animal-health.pdf']],
+},
+{
   youtube: 'https://youtube.com/shorts/Sn3jHxJz3OU',
   data: '2026-12-25',
   tema: 'patents',
