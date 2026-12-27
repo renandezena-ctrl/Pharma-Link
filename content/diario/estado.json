@@ -1,18 +1,18 @@
 {
  "anvisa": {
-  "conferido": "2026-12-26",
+  "conferido": "2026-12-27",
   "data": "2026-12-25",
   "ok": true
  },
  "cep": {
-  "conferido": "2026-12-26",
-  "data": "2026-12-26",
+  "conferido": "2026-12-27",
+  "data": "2026-12-27",
   "ok": true
  },
  "dmf": {
-  "conferido": "2026-12-26",
-  "data": "2026-12-26",
-  "ok": false,
+  "conferido": "2026-12-27",
+  "data": "2026-12-27",
+  "ok": true,
   "trimestre": "2026-3"
  },
  "inpi": {
@@ -21,17 +21,15 @@
   "ok": false
  },
  "noticias": {
-  "conferido": "2026-12-26",
-  "data": "2026-12-26",
-  "falhas": [
-   "FDA"
-  ],
+  "conferido": "2026-12-27",
+  "data": "2026-12-27",
+  "falhas": [],
   "ok": true,
   "robo": "2026-12-23"
  },
  "ob": {
-  "conferido": "2026-12-26",
+  "conferido": "2026-12-27",
   "data": "2026-12-11",
-  "ok": false
+  "ok": true
  }
 }
