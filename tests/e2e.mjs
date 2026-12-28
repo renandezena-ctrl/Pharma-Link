@@ -34,7 +34,7 @@ try {
   ok(titles.size === 30, '30 pages with their own title', titles.size);
   for (const [a, b] of [['/home', '/'], ['/en/platforms', '/platforms'], ['/pt/home', '/pt']]) { const r = await fetch(B + a, { redirect: 'manual' }); ok(r.status === 308 && new URL(r.headers.get('location'), B).pathname === b, `redirect ${a}`, r.status + r.headers.get('location')); }
   ok((await fetch(B + '/does-not-exist')).status === 404 && (await fetch(B + '/pt/nada')).status === 404 && (await fetch(B + '/scientific-news/none')).status === 404, 'unknown pages answer 404');
-  const sm = await (await fetch(B + '/sitemap.xml')).text(), rb = await (await fetch(B + '/robots.txt')).text(); ok(sm.split('<url>').length - 1 === (14 + 8) * 2 && /Sitemap:/.test(rb) && /Disallow: \/admin/.test(rb), 'sitemap and robots', sm.split('<url>').length - 1);
+  const sm = await (await fetch(B + '/sitemap.xml')).text(), rb = await (await fetch(B + '/robots.txt')).text(); ok(sm.split('<url>').length - 1 === (16 + 8) * 2 && /Sitemap:/.test(rb) && /Disallow: \/admin/.test(rb), 'sitemap and robots', sm.split('<url>').length - 1);
   const hrefs = new Set(); for (const u of ['/', '/pt', '/radar-regulatorio', '/advertising']) for (const m of (await (await fetch(B + u)).text()).matchAll(/href="(\/[^"#]*)"/g)) hrefs.add(m[1]);
   const broken = []; for (const h of hrefs) { const r = await fetch(B + h.replace(/&amp;/g, '&')); if (!r.ok) broken.push(h); } ok(!broken.length, `${hrefs.size} internal links work`, broken.join());
   // ----- navigation and language -----

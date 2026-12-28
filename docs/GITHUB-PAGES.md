@@ -50,3 +50,18 @@ npm run pages
 ```
 
 O resultado fica na pasta `pages`.
+
+## Atualizar as fórmulas da ANMAT (Pré-formulação > ANMAT)
+
+As fórmulas vêm do projeto `anmat-formulary`, que lê os PDFs das disposições da ANMAT e grava o `formulary.db`. Entram só as fórmulas com a quantidade de todos os componentes.
+
+1. No `anmat-formulary`, rode `run_pipeline.bat` para ler os PDFs novos.
+2. Aqui, gere o arquivo do site:
+
+```bash
+python scripts/anmat-export.py C:/Users/Mauricio/anmat-formulary/formulary.db
+```
+
+3. Faça o commit de `public/apps/anmat/formulas.json`. O site é refeito sozinho.
+
+A busca roda no navegador (`public/apps/anmat.js`). Para criar outra subaba em Pré-formulação, acrescente uma linha em `PRE_TABS`, em `src/components/subtabs.tsx`.

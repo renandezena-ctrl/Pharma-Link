@@ -35,8 +35,8 @@ export function Header({ lang }: { lang: Lang }) {
           </nav>
         </details>
       </div>
-      <nav aria-label={L(lang, 'Main menu', 'Menu principal')} className="wrap hidden justify-between gap-x-2 min-[1230px]:flex">
-        {items('-mb-px flex min-h-11 items-center border-b-[3px] border-transparent text-[13.5px] font-medium whitespace-nowrap hover:text-[#1257c9]', '!border-tech font-bold', NAV.slice(1))}</nav>
+      <nav aria-label={L(lang, 'Main menu', 'Menu principal')} className="wrap hidden justify-between gap-x-1 min-[1230px]:flex">
+        {items('-mb-px flex min-h-11 items-center border-b-[3px] border-transparent text-[12.5px] font-medium whitespace-nowrap hover:text-[#1257c9]', '!border-tech font-bold', NAV.slice(1))}</nav>
     </header>
   );
 }
