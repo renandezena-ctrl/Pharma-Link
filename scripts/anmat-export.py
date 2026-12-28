@@ -24,6 +24,7 @@ products = db.execute('''
   SELECT id, product_name, company, dosage_form_en, basis, strength_text, certificate_no, disposition, year, source_file
   FROM products p
   WHERE duplicate_of IS NULL
+    AND COALESCE(doc_type, '') NOT LIKE 'Handbook%'  -- formulary.db also holds the formulas of a manufacturing handbook
     AND EXISTS (SELECT 1 FROM ingredients i WHERE i.product_id = p.id)
     AND NOT EXISTS (SELECT 1 FROM ingredients i WHERE i.product_id = p.id AND i.qty IS NULL AND COALESCE(i.qs, 0) = 0)
   ORDER BY year DESC, disposition DESC, id''').fetchall()
