@@ -1,0 +1,55 @@
+[
+{
+"id": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-12152026",
+"s": "FDA",
+"c": "quality-control",
+"t": "Warning letter: Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
+"l": "en",
+"d": "CGMP / Finished Pharmaceuticals / Adulterated",
+"u": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-12152026",
+"p": "2026-12-28"
+},
+{
+"id": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-07112024",
+"s": "FDA",
+"c": "quality-control",
+"t": "Warning letter: Jiangsu Hengrui Pharmaceuticals Co., Ltd.",
+"l": "en",
+"d": "CGMP / Finished Pharmaceuticals / Adulterated",
+"u": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/jiangsu-hengrui-pharmaceuticals-co-ltd-679790-07112024",
+"p": "2026-12-28"
+},
+{
+"id": "pmid:43249150",
+"s": "PubMed",
+"c": "manufacturing",
+"t": "A video tracking method to measure the deformation of tableting machines under load: Application to a compaction simulator and a rotary press",
+"l": "en",
+"by": "Traia Y, Tchoreloff P, Mazel V",
+"j": "Int J Pharm X",
+"u": "https://doi.org/10.1016/j.ijpx.2026.100740",
+"p": "2026-12-28"
+},
+{
+"id": "pmid:43249103",
+"s": "PubMed",
+"c": "development",
+"t": "A biodegradable silicon-tannic acid nanoplatform for improved disulfiram delivery: Pharmacokinetic and therapeutic evaluation in sepsis-induced cardiomyopathy",
+"l": "en",
+"by": "Wang X, Wang D, Luo Y et al.",
+"j": "Int J Pharm X",
+"u": "https://doi.org/10.1016/j.ijpx.2026.100736",
+"p": "2026-12-28"
+},
+{
+"id": "pmid:43249071",
+"s": "PubMed",
+"c": "technology",
+"t": "Redox state of colorectal cancer cells modulates RIP-II cytotoxicity and cellular association of GSH-modified liposomes",
+"l": "en",
+"by": "Kaufmann J, Senia N, Kraus T et al.",
+"j": "Int J Pharm X",
+"u": "https://doi.org/10.1016/j.ijpx.2026.100739",
+"p": "2026-12-28"
+}
+]
