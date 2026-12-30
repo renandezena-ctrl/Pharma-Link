@@ -42,5 +42,16 @@
 "j": "Int J Pharm",
 "u": "https://doi.org/10.1016/j.ijpharm.2026.127843",
 "p": "2026-12-29"
+},
+{
+"id": "pmid:43257035",
+"s": "PubMed",
+"c": "quality-control",
+"t": "Correlating Free Sulfhydryl Content with Protein Deamidation: Structural Instability and Mitigation by Compatible Solutes",
+"l": "en",
+"by": "Li D, Liu H, Huo X et al.",
+"j": "Mol Pharm",
+"u": "https://doi.org/10.1021/acs.molpharmaceut.6c01108",
+"p": "2026-12-30"
 }
 ]
