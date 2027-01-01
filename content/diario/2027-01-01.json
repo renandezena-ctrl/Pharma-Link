@@ -1,0 +1,68 @@
+[
+{
+"id": "pmid:43263294",
+"s": "PubMed",
+"c": "quality-control",
+"t": "Computational fluid dynamics analysis of flow-through cell geometry and sample holder design in non-compendial USP 4-type dissolution apparatuses",
+"l": "en",
+"by": "Charmchi I, Ranjan A, Revuelto CG et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127832",
+"p": "2026-12-31"
+},
+{
+"id": "pmid:43263073",
+"s": "PubMed",
+"c": "analytical",
+"t": "Relative quantification of chiral amino acids using isotopic mass probes d0/d15-(S)-(5-(2-(((1-(p-methyl-N-methylbenzenesulfonyl)amino)ethenyl)oxy)carbonyl)pyrrolidin-1-yl)-5-oxopentyl)triphenylphosphonium bromide: A study of enantiomeric metabolic alterations in colorectal cancer tissues",
+"l": "en",
+"by": "Xu X, Li Y, Fang Z et al.",
+"j": "J Pharm Biomed Anal",
+"u": "https://doi.org/10.1016/j.jpba.2026.117841",
+"p": "2026-12-31"
+},
+{
+"id": "pmid:43263072",
+"s": "PubMed",
+"c": "excipients",
+"t": "Nano DSC and TGA as tools for evaluation of critical quality attributes of poloxamer-based thermoresponsive systems using a design of experiments",
+"l": "en",
+"by": "Ramalho ME, Aparecida JVM, Tavares Júnior AG et al.",
+"j": "J Pharm Biomed Anal",
+"u": "https://doi.org/10.1016/j.jpba.2026.117843",
+"p": "2026-12-31"
+},
+{
+"id": "pmid:43261869",
+"s": "PubMed",
+"c": "technology",
+"t": "Anticancer Activity and Induction of Apoptotic Biomarkers of Foeniculum vulgare Seed-Mediated Silver Nanoparticles Against Hepatocellular Carcinoma Cell Lines",
+"l": "en",
+"by": "Samman WA, Tawfeek HM, Jardan YAB et al.",
+"j": "Drug Dev Ind Pharm",
+"u": "https://doi.org/10.1080/03639045.2026.2777925",
+"p": "2026-12-31"
+},
+{
+"id": "pmid:43254083",
+"s": "PubMed",
+"c": "technology",
+"t": "Pharmacokinetics, biodistribution, and intracellular trafficking of intravenously administered mRNA-lipid nanoparticles",
+"l": "en",
+"by": "Escalona-Rayo O, Quintanar-Guerrero D, Slütter B et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127847",
+"p": "2026-12-29"
+},
+{
+"id": "pmid:43251026",
+"s": "PubMed",
+"c": "technology",
+"t": "Precision spleen-targeted liposomes: design strategies, immune-cell targeting, and translational perspectives",
+"l": "en",
+"by": "Haloi P, Pareek A, Kapoor DU et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127819",
+"p": "2026-12-28"
+}
+]
