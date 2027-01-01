@@ -64,5 +64,71 @@
 "j": "Int J Pharm",
 "u": "https://doi.org/10.1016/j.ijpharm.2026.127819",
 "p": "2026-12-28"
+},
+{
+"id": "pmid:43265231",
+"s": "PubMed",
+"c": "analytical",
+"t": "A biomimetic permeability index for beyond-rule-of-five molecules: Combining dynamic hydrophobic surface exposure with IAM chromatography",
+"l": "en",
+"by": "Valko K",
+"j": "ADMET DMPK",
+"u": "https://doi.org/10.5599/admet.3737",
+"p": "2027-01-01"
+},
+{
+"id": "pmid:43265214",
+"s": "PubMed",
+"c": "development",
+"t": "Simultaneous electrochemical determination of acetaminophen and ciprofloxacin in pharmaceutical formulations using a holmium-modified UiO-66 metal-organic framework electrode",
+"l": "en",
+"by": "Man NQ, Thoa PTH, Quy PT et al.",
+"j": "ADMET DMPK",
+"u": "https://doi.org/10.5599/admet.3535",
+"p": "2027-01-01"
+},
+{
+"id": "pmid:43265193",
+"s": "PubMed",
+"c": "innovation",
+"t": "Integration of quality by design with artificial intelligence/machine learning technologies in pharmaceutical manufacturing: A comprehensive review",
+"l": "en",
+"by": "Ghosal S, Panda N, Jena BR et al.",
+"j": "ADMET DMPK",
+"u": "https://doi.org/10.5599/admet.3565",
+"p": "2027-01-01"
+},
+{
+"id": "pmid:43265180",
+"s": "PubMed",
+"c": "development",
+"t": "Phosphate-buffer induced pH-dependence in solubility of uncharged drugs",
+"l": "en",
+"by": "Avdeef A",
+"j": "ADMET DMPK",
+"u": "https://doi.org/10.5599/admet.3814",
+"p": "2027-01-01"
+},
+{
+"id": "pmid:43265172",
+"s": "PubMed",
+"c": "quality-control",
+"t": "Vitrified cargo in a mucoadhesive vesicle: Gastric resistance and ambient stability",
+"l": "en",
+"by": "Tejeda S, Igbe I, Ekaye SO et al.",
+"j": "ADMET DMPK",
+"u": "https://doi.org/10.5599/admet.3798",
+"p": "2027-01-01"
+},
+{
+"id": "pmid:43265037",
+"s": "PubMed",
+"c": "development",
+"t": "Mechanistic insights into synergistic hydrotropy in the solubility enhancement of indomethacin: An integrated experimental, computational and machine-learning approach",
+"l": "en",
+"by": "Alsalhi MS, Obaidullah AJ, Bakheit AH et al.",
+"j": "Int J Pharm X",
+"u": "https://doi.org/10.1016/j.ijpx.2026.100738",
+"p": "2027-01-01"
 }
 ]
