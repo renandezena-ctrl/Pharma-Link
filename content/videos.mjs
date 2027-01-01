@@ -16,6 +16,39 @@
 // Temas: industry, development, research, technology, solid-state, apis, excipients, analytical, regulatory, patents, innovation, quality-control, manufacturing
 export default [
 {
+  youtube: 'https://youtube.com/shorts/u03IctRE-b8',
+  data: '2027-01-01',
+  tema: 'patents',
+  duracao: '1 min 44 s',
+  formato: '9:16',
+  titulo: 'O ativo entrou na pele? Pedido de patente avalia a permeação por ultrassom', titulo_en: 'Did the active get into the skin? Patent application assesses permeation by ultrasound',
+  caso: `A célula de Franz é a referência para medir a permeação cutânea, mas é um teste fora do corpo: não mostra a circulação nem a resposta do tecido. O pedido de patente BR 10 2026 007802-6, publicado em setembro de 2026, propõe avaliar a pele in vivo com ultrassom.
+
+Método: três leituras, antes e depois da aplicação. O modo B mostra a estrutura da pele, o Doppler mostra a circulação e a elastografia mede a rigidez. São 12 etapas, mais uma opcional, com ambiente controlado, ajustes travados e transdutor preso a um suporte.
+
+Resultados: no teste com minoxidil a 5%, a área com vasos subiu de 6,4% para 21,9% em 45 minutos, e a rigidez da derme caiu cerca de 38%. No rosto, com ácido hialurônico, 5 pulsos por segundo deixaram a pele mais rígida, e 3 pulsos a relaxaram.
+
+Limites: o teste com minoxidil foi em uma só paciente, sem controle descrito. O ultrassom mostra o efeito no tecido, não a concentração do ativo. E o brilho da imagem caiu com minoxidil, mas subiu com outros produtos.
+
+Situação: pedido não é patente, e o exame ainda precisa ser feito. A Lei 9.279/1996 (art. 10, VIII) não considera invenção os métodos de diagnóstico aplicados ao corpo humano. Se este caso se enquadra, cabe ao INPI dizer.
+
+Conteúdo informativo. Não é orientação médica nem jurídica. Narração e personagem geradas por computador.`,
+  caso_en: `The Franz cell is the reference for measuring skin permeation, but it is a test outside the body: it shows neither blood flow nor the response of the tissue. Patent application BR 10 2026 007802-6, published in September 2026, proposes assessing the skin in vivo with ultrasound.
+
+Method: three readings, before and after application. B-mode shows the structure of the skin, Doppler shows blood flow and elastography measures stiffness. There are 12 steps, plus an optional one, with a controlled environment, locked settings and the transducer fixed to a support.
+
+Results: in the test with 5% minoxidil, the area with vessels rose from 6.4% to 21.9% in 45 minutes, and the stiffness of the dermis fell by about 38%. On the face, with hyaluronic acid, 5 pulses per second made the skin stiffer, and 3 pulses relaxed it.
+
+Limits: the minoxidil test was on a single patient, with no control described. Ultrasound shows the effect on the tissue, not the concentration of the active. And image brightness fell with minoxidil but rose with other products.
+
+Status: an application is not a patent, and it has yet to be examined. Brazilian Law 9,279/1996 (art. 10, VIII) does not consider diagnostic methods applied to the human body to be inventions. Whether this case falls under that rule is for INPI to say. The video is in Portuguese.
+
+For information only. This is not medical or legal advice. Computer-generated narration and character.`,
+  pontos: ['Efeito no tecido é uma medida indireta: não prova quanto ativo entrou.', 'Sem controle e com uma só paciente, o resultado é um indício, não uma validação.', 'Padronizar ambiente, ajustes e posição do transdutor é o que torna as leituras comparáveis.', 'Pedido não é patente: o INPI ainda vai examinar se o método pode ser protegido.'],
+  pontos_en: ['An effect on the tissue is an indirect measure: it does not prove how much active got in.', 'With no control and a single patient, the result is a hint, not a validation.', 'Standardising the environment, settings and transducer position is what makes readings comparable.', 'An application is not a patent: INPI has yet to examine whether the method can be protected.'],
+  materiais: [['Busca de patentes do INPI: BR 10 2026 007802-6', 'https://busca.inpi.gov.br/pePI/'], ['Lei 9.279/1996, art. 10 (Planalto)', 'https://www.planalto.gov.br/ccivil_03/leis/l9279.htm']],
+},
+{
   youtube: 'https://youtube.com/shorts/rANvzxsqFGM',
   data: '2026-12-27',
   tema: 'excipients',
