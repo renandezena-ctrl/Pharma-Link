@@ -16,6 +16,39 @@
 // Temas: industry, development, research, technology, solid-state, apis, excipients, analytical, regulatory, patents, innovation, quality-control, manufacturing
 export default [
 {
+  youtube: 'https://youtube.com/shorts/x2pdDrirW98',
+  data: '2027-01-02',
+  tema: 'analytical',
+  duracao: '2 min 28 s',
+  formato: '4:5',
+  titulo: 'Impureza desconhecida no comprimido: a reação entre o blíster e a povidona', titulo_en: 'Unknown impurity in a tablet: the reaction between the blister and povidone',
+  caso: `Um comprimido em blíster de PVC passou a mostrar um pico desconhecido na estabilidade: 1,2% em relação ao ativo, acima do limite de identificação. De onde ele veio?
+
+Origem: o placebo, sem ativo, também formou a impureza no blíster. Nos comprimidos a granel e nos guardados em vidro âmbar, ela não foi detectada. No blíster, apareceu após uma semana a 25 °C e 60% de umidade relativa.
+
+Identificação: 96 comprimidos foram extraídos e concentrados em 500 µL. A espectrometria de massas de alta resolução levou à fórmula C14H25NO3S. No próprio comprimido estavam os dois precursores: um dissulfeto, ligado ao estabilizante do PVC, e a 2-pirrolidona, ligada à povidona.
+
+Confirmação: a reação entre o DMTE, estabilizante de estanho do PVC, e a 2-pirrolidona gerou um produto com o mesmo tempo de retenção e o mesmo espectro de fragmentação da impureza. Após 112 injeções para isolar o composto, a RMN mostrou o enxofre ligado ao carbono 5 do anel.
+
+Alcance: é o estudo de um produto. O estabilizante de estanho formou cerca de dez vezes mais impureza do que o dissulfeto, o que sugere, sem provar, um papel catalítico do metal. O artigo não avalia a toxicidade.
+
+Fonte: Vaneeckhaute et al., Pharmaceutics 2026, 18, 1153. Entre os autores há funcionários do fabricante e do laboratório contratado por ele. Conteúdo técnico informativo.`,
+  caso_en: `During stability testing, a tablet in a PVC blister began to show an unknown peak: 1.2% relative to the active, above the identification threshold. Where did it come from?
+
+Origin: the placebo, with no active, also formed the impurity in the blister. It was not detected in bulk tablets or in those kept in amber glass. In the blister, it appeared after one week at 25 °C and 60% relative humidity.
+
+Identification: 96 tablets were extracted and concentrated to 500 µL. High-resolution mass spectrometry led to the formula C14H25NO3S. Both precursors were in the tablet itself: a disulfide, linked to the PVC stabiliser, and 2-pyrrolidone, linked to povidone.
+
+Confirmation: the reaction between DMTE, the tin stabiliser in the PVC, and 2-pyrrolidone gave a product with the same retention time and the same fragmentation spectrum as the impurity. After 112 injections to isolate the compound, NMR showed the sulfur bonded to carbon 5 of the ring.
+
+Scope: this is a study of one product. The tin stabiliser formed about ten times more impurity than the disulfide, which suggests, but does not prove, a catalytic role for the metal. The article does not assess toxicity.
+
+Source: Vaneeckhaute et al., Pharmaceutics 2026, 18, 1153. The authors include employees of the manufacturer and of the laboratory it contracted. The video is in Portuguese. Technical content for information only.`,
+  pontos: ['O placebo na embalagem final separa o que vem do ativo do que vem do excipiente e do blíster.', 'Procure os precursores no próprio comprimido: eles indicam os dois lados da reação.', 'Massa exata propõe a fórmula; síntese e RMN definem a estrutura.', 'Na avaliação de risco, inclua o estabilizante do PVC e as impurezas da povidona.'],
+  pontos_en: ['A placebo in the final pack separates what comes from the active from what comes from the excipient and the blister.', 'Look for the precursors in the tablet itself: they point to the two sides of the reaction.', 'Accurate mass proposes the formula; synthesis and NMR define the structure.', 'In the risk assessment, include the PVC stabiliser and the impurities in povidone.'],
+  materiais: [['Artigo completo, acesso aberto (Pharmaceutics, 2026)', 'https://doi.org/10.3390/pharmaceutics18091153']],
+},
+{
   youtube: 'https://youtube.com/shorts/u03IctRE-b8',
   data: '2027-01-01',
   tema: 'patents',
