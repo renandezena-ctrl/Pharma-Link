@@ -1,0 +1,28 @@
+noticias
+  ANVISA: 1
+  FDA: 11
+  EMA: 0
+  ICH: 0
+  INPI: 0
+  PubMed: 40
+  9 s
+ob
+  1 s
+cep
+  4 s
+dmf
+  1 s
+anvisa
+  19 s
+inpi
+  processos 5206 antes 86123
+  FALHOU, ficam os dados anteriores: base do INPI com 5206 processos
+Traceback (most recent call last):
+  File "/home/runner/work/Pharma-Link/Pharma-Link/scripts/atualizar.py", line 330, in <module>
+    try: e['data'] = noticias(desde) if k == 'noticias' else FONTES[k](); e['conferido'] = HOJE; e['ok'] = True
+                                                             ~~~~~~~~~^^
+  File "/home/runner/work/Pharma-Link/Pharma-Link/scripts/atualizar.py", line 281, in inpi
+    if len(B) < antes * .98: raise ValueError(f'base do INPI com {len(B)} processos')
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: base do INPI com 5206 processos
+  8 s
