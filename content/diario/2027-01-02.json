@@ -1,0 +1,46 @@
+[
+{
+"id": "pmid:43265657",
+"s": "PubMed",
+"c": "quality-control",
+"t": "Predictive dissolution modelling for real-time release testing of tablets using formulation properties and in-line process data",
+"l": "en",
+"by": "Zugah MN, Ryckaert A, Matsunami K et al.",
+"j": "Int J Pharm",
+"u": "https://doi.org/10.1016/j.ijpharm.2026.127820",
+"p": "2027-01-01"
+},
+{
+"id": "pmid:43265255",
+"s": "PubMed",
+"c": "technology",
+"t": "5-fluorouracil-loaded polyhydroxyalkanoate micro- and nanoparticles: preparation, characterisation and in vitro evaluation",
+"l": "en",
+"by": "Lipaikin S, Dorokhin A, Ryltseva G et al.",
+"j": "ADMET DMPK",
+"u": "https://doi.org/10.5599/admet.3626",
+"p": "2027-01-01"
+},
+{
+"id": "pmid:43265196",
+"s": "PubMed",
+"c": "technology",
+"t": "ZnFe(2)O(4) nanoparticle-modified screen-printed electrode for determination of serotonin in the presence of dopamine and tryptophan",
+"l": "en",
+"by": "AlSaeedi AH, Abood ES, Thyab RM",
+"j": "ADMET DMPK",
+"u": "https://doi.org/10.5599/admet.3504",
+"p": "2027-01-01"
+},
+{
+"id": "pmid:43265186",
+"s": "PubMed",
+"c": "technology",
+"t": "Anti-amyloid activity of carrageenan-loaded liposomal nanocarriers against subcutaneous insulin-induced amyloid masses in rats",
+"l": "en",
+"by": "Udayakumar S, Girigoswami K, Kiran V et al.",
+"j": "ADMET DMPK",
+"u": "https://doi.org/10.5599/admet.3536",
+"p": "2027-01-01"
+}
+]
