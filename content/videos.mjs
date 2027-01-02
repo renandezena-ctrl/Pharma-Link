@@ -18,8 +18,7 @@ export default [
 {
   youtube: 'https://youtube.com/shorts/x2pdDrirW98',
   data: '2027-01-02',
-  tema: 'analytical',
-  duracao: '2 min 28 s',
+  tema: 'quality-control',
   formato: '4:5',
   titulo: 'Impureza desconhecida no comprimido: a reação entre o blíster e a povidona', titulo_en: 'Unknown impurity in a tablet: the reaction between the blister and povidone',
   caso: `Um comprimido em blíster de PVC passou a mostrar um pico desconhecido na estabilidade: 1,2% em relação ao ativo, acima do limite de identificação. De onde ele veio?
